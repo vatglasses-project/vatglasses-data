@@ -1257,7 +1257,7 @@
         "KEN": { "colours": [{ "hex": "#888888" }], "pre": ["BN-KEN"], "type": "CTR", "frequency": "120.150", "callsign": "Brisbane Centre" },
         "KPL": { "colours": [{ "hex": "#888888" }], "pre": ["BN-KPL"], "type": "CTR", "frequency": "125.900", "callsign": "Brisbane Centre" },
         "MNN": { "colours": [{ "hex": "#888888" }], "pre": ["BN-MNN"], "type": "CTR", "frequency": "130.100", "callsign": "Brisbane Centre" },
-        "YWE": { "colours": [{ "hex": "#888888" }], "pre": ["ML-MUN"], "type": "CTR", "frequency": "132.600", "callsign": "Melbourne Centre" },
+        "MUN": { "colours": [{ "hex": "#888888" }], "pre": ["ML-MUN"], "type": "CTR", "frequency": "132.600", "callsign": "Melbourne Centre" },
         "OLW": { "colours": [{ "hex": "#888888" }], "pre": ["ML-OLW"], "type": "CTR", "frequency": "134.000", "callsign": "Melbourne Centre" },
         "SNO": { "colours": [{ "hex": "#888888" }], "pre": ["ML-SNO"], "type": "CTR", "frequency": "124.000", "callsign": "Melbourne Centre" },
         "TBD": { "colours": [{ "hex": "#888888" }], "pre": ["ML-TBD"], "type": "CTR", "frequency": "123.050", "callsign": "Melbourne Centre" },
