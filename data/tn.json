@@ -1,7 +1,7 @@
 {
     "airspace": [
         {
-            "id": "Upper (Class A)",
+            "id": "Upper",
             "group": "TNCF",
             "owner": [
                 "CC",
@@ -52,7 +52,7 @@
             ]
         },
         {
-            "id": "Low (Class A)",
+            "id": "Low",
             "group": "TNCF",
             "owner": [
                 "CC",
@@ -101,7 +101,7 @@
             ]
         },
         {
-            "id": "Low (Class E)",
+            "id": "Low",
             "group": "TNCF",
             "owner": [
                 "CC",
@@ -150,7 +150,7 @@
             ]
         },
         {
-            "id": "Hato (Class C)",
+            "id": "Hato",
             "group": "TWR",
             "owner": [
                 "CT",
@@ -190,7 +190,7 @@
             ]
         },
         {
-            "id": "Hato (Class D)",
+            "id": "Hato",
             "group": "APP",
             "owner": [
                 "CT",
@@ -230,7 +230,7 @@
             ]
         },
         {
-            "id": "Flamingo (Class D)",
+            "id": "Flamingo",
             "group": "APP",
             "owner": [
                 "CT",
@@ -274,7 +274,7 @@
             ]
         },
         {
-            "id": "Curaçao (Class E)",
+            "id": "Curaçao",
             "group": "APP",
             "owner": [
                 "CT",
@@ -456,7 +456,7 @@
             ]
         },
         {
-            "id": "Curaçao (Class A)",
+            "id": "Curaçao",
             "group": "APP",
             "owner": [
                 "CT",
@@ -504,7 +504,7 @@
             ]
         },
         {
-            "id": "Beatrix (Class D)",
+            "id": "Beatrix",
             "group": "APP",
             "owner": [
                 "BA",
@@ -554,7 +554,7 @@
             ]
         },
         {
-            "id": "Hato (Class B)",
+            "id": "Hato",
             "group": "TWR",
             "owner": [
                 "HT",
@@ -615,7 +615,7 @@
             ]
         },
         {
-            "id": "Flamingo (Class B)",
+            "id": "Flamingo",
             "group": "TWR",
             "owner": [
                 "FT",
@@ -676,7 +676,7 @@
             ]
         },
         {
-            "id": "Beatrix (Class B)",
+            "id": "Beatrix",
             "group": "TWR",
             "owner": [
                 "BT",
@@ -856,7 +856,7 @@
     "TNCB": { "callsign": "Flamingo", "coord": ["12.139444", "-68.277222"], "major": "TNCC" },
     "TNCC": { "callsign": "Hato", "coord": ["12.191944", "-68.956944"], "topdown": ["CC", "fss/ANT", "fss/ANTB", "fss/CARE"] },
     "TNCE": { "callsign": "Roosevelt", "coord": ["17.491667", "-62.975556"], "major": "TNCM" },
-    "TNCM": { "callsign": "Juliana", "coord": ["18.039722", "-63.111944"], "pre": ["SXM"], "topdown": ["zsu/R2", "fss/CARE"] },
+    "TNCM": { "callsign": "Princess Juliana", "coord": ["18.039722", "-63.111944"], "pre": ["SXM"], "topdown": ["zsu/R2", "fss/CARE"] },
     "TNCS": { "callsign": "Saba", "coord": ["17.645278", "-63.220556"], "major": "TNCM" },
     "TQPF": { "callsign": "CJ Lloyd", "coord": ["18.204722", "-63.055"], "major": "TNCM" }
   }
