@@ -33,6 +33,7 @@
         "83":{"callsign":"New York Center",         "frequency":"133.525", "pre": ["NY"], "type": "CTR", "colours": [{"hex":"#efa768"}] },
         
         "65":{"callsign":"New York Center",         "frequency":"125.925", "pre": ["NY"], "type": "CTR", "colours": [{"hex":"#efa768"}] },
+        "85":{"callsign":"New York Center",         "frequency":"121.125", "pre": ["NY"], "type": "CTR", "colours": [{"hex":"#efa768"}] },
         "86":{"callsign":"New York Center",         "frequency":"133.500", "pre": ["NY"], "type": "CTR", "colours": [{"hex":"#da6804"}] },
 
 
