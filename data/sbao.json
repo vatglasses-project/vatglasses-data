@@ -252,12 +252,12 @@
   ],
 
   "groups": {
-      "FIR":{ "name":"Atlantico", "colour": "#9780b4" },
-      "CTA":{ "name":"Approach", "colour": "#a36fd9" },
-      "TMA":{ "name":"Approach", "colour": "#a36fd9" },
-      "CTR":{ "name":"Tower", "colour": "#8c54c3" },
-      "ATZ":{ "name":"Tower", "colour": "#8c54c3" },
-      "FIZ":{ "name":"Radio", "colour": "#8d7f9f" }
+      "FIR":{ "name":"Atlantico" },
+      "CTA":{ "name":"Approach" },
+      "TMA":{ "name":"Approach" },
+      "CTR":{ "name":"Tower" },
+      "ATZ":{ "name":"Tower" },
+      "FIZ":{ "name":"Radio" }
   },
 
   "positions": {
@@ -266,49 +266,49 @@
       "frequency": "133.500",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#9780b4" }]
+      "colours": [{ "hex": "#8a1bda" }]
     },
     "AONE": {
       "callsign": "Centro Atlantico",
       "frequency": "133.075",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#a57aae" }]
+      "colours": [{ "hex": "#d92ee5" }]
     },
     "AONW": {
       "callsign": "Centro Atlantico",
       "frequency": "133.275",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#9780b4" }]
+      "colours": [{ "hex": "#6814a3" }]
     },
     "AON": {
       "callsign": "Centro Atlantico",
       "frequency": "133.025",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#8e7fb4" }]
+      "colours": [{ "hex": "#9a14a3" }]
     },
     "AOSE": {
       "callsign": "Centro Atlantico",
       "frequency": "133.325",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#ac799e" }]
+      "colours": [{ "hex": "#6814a3" }]
     },
     "AOSW": {
       "callsign": "Centro Atlantico",
       "frequency": "133.450",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#8780bc" }]
+      "colours": [{ "hex": "#471bda" }]
     },
     "AOS": {
       "callsign": "Centro Atlantico",
       "frequency": "133.125",
       "type": "FSS",
       "pre": ["SBAO"],
-      "colours": [{ "hex": "#9d7eaf" }]
+      "colours": [{ "hex": "#3614a3" }]
     }
   },
 

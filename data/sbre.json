@@ -3039,12 +3039,12 @@
   ],
 
   "groups": {
-      "FIR":{ "name":"Recife", "colour": "#ce655f" },
-      "CTA":{ "name":"Approach", "colour": "#cb7303" },
-      "TMA":{ "name":"Approach", "colour": "#cb7303" },
-      "CTR":{ "name":"Tower", "colour": "#bc3e79" },
-      "ATZ":{ "name":"Tower", "colour": "#bc3e79" },
-      "FIZ":{ "name":"Radio", "colour": "#a27b77" }
+      "FIR":{ "name":"Recife" },
+      "CTA":{ "name":"Approach" },
+      "TMA":{ "name":"Approach" },
+      "CTR":{ "name":"Tower" },
+      "ATZ":{ "name":"Tower" },
+      "FIZ":{ "name":"Radio" }
   },
 
   "positions": {
@@ -3053,301 +3053,301 @@
       "frequency": "131.250",
       "type": "TWR",
       "pre": ["SBAC"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#bb911b" }]
     },
     "TAR": {
       "callsign": "Torre Aracaju",
       "frequency": "118.800",
       "type": "TWR",
       "pre": ["SBAR"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#d6bb1f" }]
     },
     "RFN": {
       "callsign": "Radio Noronha",
       "frequency": "125.900",
       "type": "TWR",
       "pre": ["SBFN"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#c9a41d" }]
     },
     "TFZ": {
       "callsign": "Torre Fortaleza",
       "frequency": "129.000",
       "type": "TWR",
       "pre": ["SBFZ"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#b1a325" }]
     },
     "RGV": {
       "callsign": "Radio Valadares",
       "frequency": "132.050",
       "type": "TWR",
       "pre": ["SBGV"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#caaf2b" }]
     },
     "RIL": {
       "callsign": "Radio Ilheus",
       "frequency": "120.100",
       "type": "TWR",
       "pre": ["SBIL"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#bd9b28" }]
     },
     "RJE": {
       "callsign": "Radio Jericoacoara",
       "frequency": "131.050",
       "type": "TWR",
       "pre": ["SBJE"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#b6a520" }]
     },
     "TJP": {
       "callsign": "Torre Joao Pessoa",
       "frequency": "118.300",
       "type": "TWR",
       "pre": ["SBJP"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#d0b125" }]
     },
     "RJU": {
       "callsign": "Radio Juazeiro",
       "frequency": "131.750",
       "type": "TWR",
       "pre": ["SBJU"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#c39b22" }]
     },
     "RKG": {
       "callsign": "Radio Campina Grande",
       "frequency": "125.500",
       "type": "TWR",
       "pre": ["SBKG"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#bba61b" }]
     },
     "TMO": {
       "callsign": "Torre Maceio",
       "frequency": "118.250",
       "type": "TWR",
       "pre": ["SBMO"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#d6b11f" }]
     },
     "RMS": {
       "callsign": "Radio Mossoro",
       "frequency": "125.800",
       "type": "TWR",
       "pre": ["SBMS"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#c99b1d" }]
     },
     "TNT": {
       "callsign": "Torre Natal",
       "frequency": "118.700",
       "type": "TWR",
       "pre": ["SBNT"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#b19c25" }]
     },
     "RPB": {
       "callsign": "Radio Parnaiba",
       "frequency": "126.600",
       "type": "TWR",
       "pre": ["SBPB"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#caa72b" }]
     },
     "RPL": {
       "callsign": "Radio Petrolina",
       "frequency": "125.700",
       "type": "TWR",
       "pre": ["SBPL"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#bdae28" }]
     },
     "TPS": {
       "callsign": "Torre Porto Seguro",
       "frequency": "118.850",
       "type": "TWR",
       "pre": ["SBPS"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#b69d20" }]
     },
     "RE": {
       "callsign": "Centro Recife",
       "frequency": "125.400",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#ce655f" }]
+      "colours": [{ "hex": "#955b18" }]
     },
     "RENS": {
       "callsign": "Centro Recife",
       "frequency": "125.150",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#c55f65" }]
+      "colours": [{ "hex": "#af491d" }]
     },
     "RENW": {
       "callsign": "Centro Recife",
       "frequency": "126.100",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#cf6b58" }]
+      "colours": [{ "hex": "#ca7b21" }]
     },
     "REN": {
       "callsign": "Centro Recife",
       "frequency": "134.800",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#d0635d" }]
+      "colours": [{ "hex": "#ca4021" }]
     },
     "RESW": {
       "callsign": "Centro Recife",
       "frequency": "124.250",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#c06650" }]
+      "colours": [{ "hex": "#af7c1d" }]
     },
     "RES": {
       "callsign": "Centro Recife",
       "frequency": "125.100",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#ce6d4f" }]
+      "colours": [{ "hex": "#ca8f21" }]
     },
     "REW": {
       "callsign": "Centro Recife",
       "frequency": "124.550",
       "type": "CTR",
       "pre": ["SBRE"],
-      "colours": [{ "hex": "#c85b6d" }]
+      "colours": [{ "hex": "#ca6721" }]
     },
     "TRF": {
       "callsign": "Torre Recife",
       "frequency": "118.350",
       "type": "TWR",
       "pre": ["SBRF"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#d0a825" }]
     },
     "TSG": {
       "callsign": "Torre Sao Goncalo",
       "frequency": "118.200",
       "type": "TWR",
       "pre": ["SBSG"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#c3b022" }]
     },
     "TSV": {
       "callsign": "Torre Salvador",
       "frequency": "118.300",
       "type": "TWR",
       "pre": ["SBSV"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#bb9e1b" }]
     },
     "RTC": {
       "callsign": "Radio Comandatuba",
       "frequency": "130.250",
       "type": "TWR",
       "pre": ["SBTC"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#d6a81f" }]
     },
     "TTE": {
       "callsign": "Torre Teresina",
       "frequency": "118.800",
       "type": "TWR",
       "pre": ["SBTE"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#c9b21d" }]
     },
     "PTV": {
       "callsign": "Patio Terravista",
       "frequency": "131.625",
       "type": "RMP",
       "pre": ["SBTV"],
-      "colours": [{ "hex": "#927a77" }]
+      "colours": [{ "hex": "#937c6c" }]
     },
     "RTV": {
       "callsign": "Radio Terravista",
       "frequency": "131.400",
       "type": "TWR",
       "pre": ["SBTV"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#b19525" }]
     },
     "RUF": {
       "callsign": "Radio Paulo Afonso",
       "frequency": "125.850",
       "type": "TWR",
       "pre": ["SBUF"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#caa02b" }]
     },
     "RVC": {
       "callsign": "Radio Conquista",
       "frequency": "130.850",
       "type": "TWR",
       "pre": ["SBVC"],
-      "colours": [{ "hex": "#a27b77" }]
+      "colours": [{ "hex": "#bda728" }]
     },
     "TVT": {
       "callsign": "Torre Vitoria",
       "frequency": "118.100",
       "type": "TWR",
       "pre": ["SBVT"],
-      "colours": [{ "hex": "#bc3e79" }]
+      "colours": [{ "hex": "#b69620" }]
     },
     "WF": {
       "callsign": "Controle Recife",
       "frequency": "120.400",
       "type": "APP",
       "pre": ["SBWF"],
-      "colours": [{ "hex": "#cb7303" }]
+      "colours": [{ "hex": "#0cb5df" }]
     },
     "WK": {
       "callsign": "Controle Porto Seguro",
       "frequency": "120.900",
       "type": "APP",
       "pre": ["SBWK"],
-      "colours": [{ "hex": "#ca6816" }]
+      "colours": [{ "hex": "#16f3bc" }]
     },
     "WL": {
       "callsign": "Controle Ilheus",
       "frequency": "120.100",
       "type": "APP",
       "pre": ["SBWL"],
-      "colours": [{ "hex": "#cb7303" }]
+      "colours": [{ "hex": "#0c56df" }]
     },
     "WZ": {
       "callsign": "Controle Fortaleza",
       "frequency": "133.000",
       "type": "APP",
       "pre": ["SBWZ"],
-      "colours": [{ "hex": "#b57204" }]
+      "colours": [{ "hex": "#3494f4" }]
     },
     "XA": {
       "callsign": "Controle Aracaju",
       "frequency": "120.300",
       "type": "APP",
       "pre": ["SBXA"],
-      "colours": [{ "hex": "#ca6816" }]
+      "colours": [{ "hex": "#16f3bc" }]
     },
     "XE": {
       "callsign": "Controle Teresina",
       "frequency": "119.600",
       "type": "APP",
       "pre": ["SBXE"],
-      "colours": [{ "hex": "#cb7303" }]
+      "colours": [{ "hex": "#16e8f3" }]
     },
     "XM": {
       "callsign": "Controle Maceio",
       "frequency": "119.250",
       "type": "APP",
       "pre": ["SBXM"],
-      "colours": [{ "hex": "#b57204" }]
+      "colours": [{ "hex": "#0c56df" }]
     },
     "XR": {
       "callsign": "Controle Vitoria",
       "frequency": "119.850",
       "type": "APP",
       "pre": ["SBXR"],
-      "colours": [{ "hex": "#ca6816" }]
+      "colours": [{ "hex": "#0ac2af" }]
     },
     "XS": {
       "callsign": "Controle Salvador",
       "frequency": "119.350",
       "type": "APP",
       "pre": ["SBXS"],
-      "colours": [{ "hex": "#cb7303" }]
+      "colours": [{ "hex": "#0a9dc2" }]
     },
     "XT": {
       "callsign": "Controle Natal",
       "frequency": "119.300",
       "type": "APP",
       "pre": ["SBXT"],
-      "colours": [{ "hex": "#b57204" }]
+      "colours": [{ "hex": "#0c56df" }]
     }
   },
 
