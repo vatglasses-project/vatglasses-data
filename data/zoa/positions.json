@@ -53,7 +53,7 @@
         "N5P":    { "callsign": "NorCal Approach",   "frequency": "123.700", "pre": ["SMF", "NCT"], "type": "APP", "colours": [{"hex": "#e6d800"}] },
         "N5X":    { "callsign": "NorCal Approach",   "frequency": "127.400", "pre": ["SMF"],        "type": "APP", "colours": [{"hex": "#ffffff"}] },
         "N8N":    { "callsign": "NorCal Approach",   "frequency": "126.300", "pre": ["RNO"],        "type": "APP", "colours": [{"hex": "#e60049"}] },
-        "N8S":    { "callsign": "NorCal Approach",   "frequency": "119.200", "pre": ["RNO"],        "type": "APP", "colours": [{"hex": "#0bb4ff"}] },
+        "N8S":    { "callsign": "NorCal Approach",   "frequency": "119.200", "pre": ["RNO"],        "type": "APP", "colours": [{"hex": "#7d7f7d"}] },
         "FATC":   { "callsign": "Fresno Approach",   "frequency": "132.350", "pre": ["FAT"],        "type": "APP", "colours": [{"hex": "#ffffff"}] },
         "FATF":   { "callsign": "Fresno Approach",   "frequency": "119.600", "pre": ["FAT"],        "type": "APP", "colours": [{"hex": "#ffffff"}] },
         "FATS":   { "callsign": "Fresno Approach",   "frequency": "118.500", "pre": ["FAT"],        "type": "APP", "colours": [{"hex": "#ffffff"}] },
@@ -65,6 +65,26 @@
         "SUUN":   { "callsign": "Travis Approach",   "frequency": "126.600", "pre": ["SUU"],        "type": "APP", "colours": [{"hex": "#ffffff"}] },
         "SUUS":   { "callsign": "Travis Approach",   "frequency": "119.900", "pre": ["SUU"],        "type": "APP", "colours": [{"hex": "#ffffff"}] }
         
+    },
+    "extend": {
+        "maps": [
+            {
+                "suffix": ["APP", "DEP", "CTR", "TMU"],
+                "map": {
+                    "Area A": "N1M",
+                    "Area B": "N2B",
+                    "Area C": "N3C",
+                    "Area D": "N4U",
+                    "Area E": "N5P",
+                    "Area R": "N8S",
+                    "NCT TRACON": ["N1M", "N2B", "N3C", "N4U", "N5P", "N8S"],
+                    "FAT TRACON": "FATF",
+                    "NFL RAPCON": "NFLA",
+                    "NLC RAPCON": "NLCA",
+                    "SUU RAPCON": "SUUS"
+                }
+            }
+        ]
     },
     "callsigns": {
         "DEL": {
