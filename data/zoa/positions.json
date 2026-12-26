@@ -66,6 +66,26 @@
         "SUUS":   { "callsign": "Travis Approach",   "frequency": "119.900", "pre": ["SUU"],        "type": "APP", "colours": [{"hex": "#ffffff"}] }
         
     },
+    "extend": {
+        "maps": [
+            {
+                "suffix": ["APP", "DEP", "CTR", "TMU"],
+                "map": {
+                    "Area A": "N1M",
+                    "Area B": "N2B",
+                    "Area C": "N3C",
+                    "Area D": "N4U",
+                    "Area E": "N5P",
+                    "Area R": "N8S",
+                    "NCT TRACON": ["N1M", "N2B", "N3C", "N4U", "N5P", "N8S"],
+                    "FAT TRACON": "FATF",
+                    "NFL RAPCON": "NFLA",
+                    "NLC RAPCON": "NLCA",
+                    "SUU RAPCON": "SUUS"
+                }
+            }
+        ]
+    },
     "callsigns": {
         "DEL": {
             "": "Clearance"
