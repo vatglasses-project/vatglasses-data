@@ -4472,7 +4472,7 @@
       "AA": {
           "callsign": "Winnipeg Arrival",
           "frequency": "119.500",
-          "type": "APP",
+          "type": "ARR",
           "pre": [
               "CYWG"
           ],
@@ -4938,6 +4938,9 @@
       "": "Tower"
     },
     "APP": {
+      "": "Arrival"
+    },
+    "ARR": {
       "": "Arrival"
     },
     "DEP": {
