@@ -4472,6 +4472,19 @@
       "AA": {
           "callsign": "Winnipeg Arrival",
           "frequency": "119.500",
+          "type": "APP",
+          "pre": [
+              "CYWG"
+          ],
+          "colours": [
+              {
+                  "hex": "#0000d9"
+              }
+          ]
+      },
+      "AA": {
+          "callsign": "Winnipeg Arrival",
+          "frequency": "119.500",
           "type": "ARR",
           "pre": [
               "CYWG"
