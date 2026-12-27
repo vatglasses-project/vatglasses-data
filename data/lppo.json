@@ -1,12 +1,12 @@
 {
     "airspace": [
         {
-            "id": "Radar", 
+            "id": "Control", 
             "group": "LPPO", 
             "owner": ["POC", "POR", "POR1"], 
             "sectors": [
                 {
-                    "min": 10,
+                    "min": 285,
                     "points": [
                         ["300553", "-0195057"], 
                         ["313900", "-0172500"], 
@@ -90,7 +90,7 @@
         {
             "id": "TMA", 
             "group": "LPPO", 
-            "owner": ["POT"], 
+            "owner": ["POT", "POC", "POR", "POR1"], 
             "sectors": [
                 {
                     "min": 10,
