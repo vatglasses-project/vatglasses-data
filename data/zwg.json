@@ -725,7 +725,7 @@
             "id": "Marathon",
             "group": "WPG",
             "owner": [
-                "SP",
+                "MR",
                 "EL",
                 "L",
                 "EH",
@@ -2067,7 +2067,7 @@
             "group": "TCA",
             "owner": [
                 "QT",
-                "SP",
+                "MR",
                 "EL",
                 "L",
                 "EH",
@@ -3889,7 +3889,7 @@
             "owner": [
                 "TT",
                 "QT",
-                "SP",
+                "MR",
                 "EL",
                 "L",
                 "EH",
@@ -4796,7 +4796,7 @@
               }
           ]
       },
-      "SP": {
+      "MR": {
           "callsign": "Winnipeg Centre",
           "frequency": "132.125",
           "type": "CTR",
@@ -5036,7 +5036,7 @@
         "callsign": "Geraldton",
         "coord": ["49.7786944","-86.93855"],
         "topdown": [
-            "SP",
+            "MR",
             "EL",
             "L",
             "EH",
@@ -5164,7 +5164,7 @@
         "coord": ["48.371944","-89.323889"],
         "topdown": [
             "QT",
-            "SP",
+            "MR",
             "EL",
             "L",
             "EH",
