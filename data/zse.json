@@ -2611,7 +2611,7 @@
       ]
     },
     {
-      "id": "S46",
+      "id": "Seattle",
       "group": "APP",
       "owner": ["S46", "01", "16"],
       "sectors": [
@@ -2732,7 +2732,7 @@
       ]
     },
     {
-      "id": "NUW",
+      "id": "Whidbey",
       "group": "APP",
       "owner": ["NUW", "12", "01", "16"],
       "sectors": [
@@ -2800,7 +2800,7 @@
       ]
     },
     {
-      "id": "P80",
+      "id": "Portland",
       "group": "APP",
       "owner": ["P80", "06", "16"],
       "sectors": [
@@ -2939,7 +2939,7 @@
       ]
     },
     {
-      "id": "EUG",
+      "id": "Cascade (Eugene)",
       "group": "APP",
       "owner": ["EUG", "06", "16"],
       "sectors": [
@@ -2972,7 +2972,7 @@
       ]
     },
     {
-      "id": "MFR",
+      "id": "Cascade (Medford)",
       "group": "APP",
       "owner": ["MFR", "EUG", "36", "06", "15", "14", "16"],
       "sectors": [
@@ -2996,7 +2996,7 @@
       ]
     },
     {
-      "id": "LMT",
+      "id": "Kingsley",
       "group": "APP",
       "owner": ["LMT", "10", "30", "36", "06", "13", "14", "16"],
       "sectors": [
@@ -3025,7 +3025,7 @@
       ]
     },
     {
-      "id": "GEG",
+      "id": "Spokane",
       "group": "APP",
       "owner": ["GEG", "08", "06", "11", "48", "01", "16"],
       "sectors": [
@@ -3049,7 +3049,7 @@
       ]
     },
     {
-      "id": "PSC",
+      "id": "Spokane (Tri-Cities)",
       "group": "APP",
       "owner": ["PSC", "GEG", "09", "08", "06", "47", "48", "01", "16"],
       "sectors": [
@@ -3082,7 +3082,7 @@
       ]
     },
     {
-      "id": "YKM",
+      "id": "Spokane (Yakima)",
       "group": "APP",
       "owner": ["YKM", "PSC", "GEG", "09", "08", "06", "47", "48", "01", "16"],
       "sectors": [
@@ -3111,7 +3111,7 @@
       ]
     },
     {
-      "id": "MWH",
+      "id": "Grant County",
       "group": "APP",
       "owner": ["MWH", "18", "08", "06", "07", "11", "48", "01", "16"],
       "sectors": [
@@ -3165,7 +3165,7 @@
     "06": { "callsign": "Seattle Center", "frequency": "125.800", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FFD54A" }] },
     "34": { "callsign": "Seattle Center", "frequency": "119.650", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FF7A7A" }] },
     "35": { "callsign": "Seattle Center", "frequency": "126.150", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FF66CC" }] },
-    "16": { "callsign": "Seattle Center", "frequency": "135.450", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FFFF00" }] },
+    "16": { "callsign": "Seattle Center", "frequency": "124.000", "type": "CTR", "pre": ["WPG"], "colours": [{ "hex": "#FFFF00" }] },
     "42": { "callsign": "Seattle Center", "frequency": "132.075", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FFC800" }] },
     "46": { "callsign": "Seattle Center", "frequency": "121.350", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#33FF66" }] },
     "08": { "callsign": "Seattle Center", "frequency": "123.950", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FF3300" }] },
@@ -3203,12 +3203,12 @@
   "airports": {
     "KAAT": { "pre": ["AAT"], "callsign": "Alturas Muni", "coord": ["41.482861", "-120.565417"], "ctaf": "122.800"},
     "KACV": { "pre": ["ACV"], "callsign": "Humboldt County", "coord": ["40.978117", "-124.108619"], "ctaf": "123.000"},
-    "KALW": { "pre": ["ALW"], "callsign": "Wallalla Rgnl", "coord": ["46.094561", "-118.288036"], "ctaf": "118.500"},
+    "KALW": { "pre": ["ALW"], "callsign": "Walla Walla", "coord": ["46.094561", "-118.288036"], "ctaf": "118.500", "major": "KPSC"},
     "KAST": { "pre": ["AST"], "callsign": "Astoria Rgnl", "coord": ["46.157972", "-123.878694"], "ctaf": "122.800"},
     "KAWO": { "pre": ["AWO"], "callsign": "Arlington Muni", "coord": ["48.160747", "-122.159022"], "ctaf": "122.725"},
     "KBDN": { "pre": ["BDN"], "callsign": "Bend Muni", "coord": ["44.094556", "-121.200222"], "ctaf": "123.000"},
-    "KBFI": { "pre": ["BFI"], "callsign": "Boeing Field", "coord": ["47.53", "-122.301944"], "ctaf": "118.300"},
-    "KBLI": { "pre": ["BLI"], "callsign": "Bellingham Intl", "coord": ["48.79275", "-122.537528"], "ctaf": "124.900"},
+    "KBFI": { "pre": ["BFI"], "callsign": "Boeing", "coord": ["47.53", "-122.301944"], "ctaf": "118.300", "major": "KSEA"},
+    "KBLI": { "pre": ["BLI"], "callsign": "Bellingham", "coord": ["48.79275", "-122.537528"], "ctaf": "124.900", "topdown": ["BT", "12", "01", "16"]},
     "KBOK": { "pre": ["BOK"], "callsign": "Brookings", "coord": ["42.073944", "-124.289778"], "ctaf": "122.800"},
     "KBVS": { "pre": ["BVS"], "callsign": "Skagit Rgnl", "coord": ["48.470528", "-122.421694"], "ctaf": "123.075"},
     "KCEC": { "pre": ["CEC"], "callsign": "Jack Mc Namara Field", "coord": ["41.780169", "-124.236528"], "ctaf": "122.800"},
@@ -3224,63 +3224,63 @@
     "KELN": { "pre": ["ELN"], "callsign": "Bowers Field", "coord": ["47.033028", "-120.530694"], "ctaf": "123.000"},
     "KEPH": { "pre": ["EPH"], "callsign": "Ephrata Muni", "coord": ["47.307583", "-119.515889"], "ctaf": "122.800"},
     "KESW": { "pre": ["ESW"], "callsign": "Easton State", "coord": ["47.254184", "-121.185532"], "ctaf": "122.900"},
-    "KEUG": { "pre": ["EUG"], "callsign": "Mahlon Sweet Field", "coord": ["44.12325", "-123.218667"], "ctaf": "118.900"},
+    "KEUG": { "pre": ["EUG"], "callsign": "Eugene", "coord": ["44.12325", "-123.218667"], "ctaf": "118.900", "topdown": ["EUG", "06", "16"]},
     "KFHR": { "pre": ["FHR"], "callsign": "Friday Harbor", "coord": ["48.521972", "-123.024361"], "ctaf": "128.250"},
     "KFOT": { "pre": ["FOT"], "callsign": "Rohnerville", "coord": ["40.5539444", "-124.1326667"], "ctaf": "122.900"},
     "KGCD": { "pre": ["GCD"], "callsign": "Grant Co Rgnl/Ogilvie Field", "coord": ["44.402867", "-118.967883"], "ctaf": "122.800"},
-    "KGEG": { "pre": ["GEG"], "callsign": "Spokane Intl", "coord": ["47.619861", "-117.533833"], "ctaf": "118.300"},
+    "KGEG": { "pre": ["GEG"], "callsign": "Spokane", "coord": ["47.619861", "-117.533833"], "ctaf": "118.300", "topdown": ["GEG", "08", "06", "11", "48", "01", "16"]},
     "KGIC": { "pre": ["GIC"], "callsign": "Idaho County", "coord": ["45.942667", "-116.123028"], "ctaf": "122.800"},
-    "KGRF": { "pre": ["GRF"], "callsign": "Gray Army Airfield", "coord": ["47.083153", "-122.579569"], "ctaf": "119.325"},
-    "KHIO": { "pre": ["HIO"], "callsign": "Portland-Hillsboro", "coord": ["45.540394", "-122.949964"], "ctaf": "119.300"},
+    "KGRF": { "pre": ["GRF"], "callsign": "Gray", "coord": ["47.083153", "-122.579569"], "ctaf": "119.325", "major": "KSEA"},
+    "KHIO": { "pre": ["HIO"], "callsign": "Hillsboro", "coord": ["45.540394", "-122.949964"], "ctaf": "119.300", "major": "KPDX"},
     "KHQM": { "pre": ["HQM"], "callsign": "Bowerman Field", "coord": ["46.971203", "-123.936558"], "ctaf": "122.700"},
     "KHRI": { "pre": ["HRI"], "callsign": "Hermiston Muni", "coord": ["45.828222", "-119.259167"], "ctaf": "122.800"},
     "KJSY": { "pre": ["JSY"], "callsign": "Joseph State", "coord": ["45.35955", "-117.253836"], "ctaf": "122.800"},
     "KKLS": { "pre": ["KLS"], "callsign": "Southwest Washington Rgnl", "coord": ["46.118", "-122.898361"], "ctaf": "122.725"},
     "KLGD": { "pre": ["LGD"], "callsign": "La Grande/Union County", "coord": ["45.289548", "-118.006124"], "ctaf": "122.800"},
     "KLKV": { "pre": ["LKV"], "callsign": "Lake County", "coord": ["42.161111", "-120.399083"], "ctaf": "122.800"},
-    "KLMT": { "pre": ["LMT"], "callsign": "Crater Lake/Klamath Rgnl", "coord": ["42.156139", "-121.733222"], "ctaf": "133.975"},
-    "KLWS": { "pre": ["LWS"], "callsign": "Lewiston/Nez Perce Co", "coord": ["46.374497", "-117.015394"], "ctaf": "119.400"},
-    "KMFR": { "pre": ["MFR"], "callsign": "Rogue Valley Intl", "coord": ["42.374228", "-122.873497"], "ctaf": "119.400"},
+    "KLMT": { "pre": ["LMT"], "callsign": "Kingsley", "coord": ["42.156139", "-121.733222"], "ctaf": "133.975", "topdown": ["LMT", "10", "30", "36", "06", "13", "14", "16"]},
+    "KLWS": { "pre": ["LWS"], "callsign": "Lewiston", "coord": ["46.374497", "-117.015394"], "ctaf": "119.400", "topdown": ["08", "06", "11", "48", "01", "16"]},
+    "KMFR": { "pre": ["MFR"], "callsign": "Medford", "coord": ["42.374228", "-122.873497"], "ctaf": "119.400", "topdown": ["MFR", "EUG", "36", "06", "15", "14", "16"]},
     "KMMV": { "pre": ["MMV"], "callsign": "Mc Minnville Muni", "coord": ["45.194444", "-123.135944"], "ctaf": "123.000"},
-    "KMWH": { "pre": ["MWH"], "callsign": "Grant County Intl", "coord": ["47.207708", "-119.320189"], "ctaf": "118.250"},
+    "KMWH": { "pre": ["MWH"], "callsign": "Grant County", "coord": ["47.207708", "-119.320189"], "ctaf": "118.250", "topdown": ["MWH", "18", "08", "06", "07", "11", "48", "01", "16"]},
     "KNOW": { "pre": ["NOW"], "callsign": "Port Angeles CGAS", "coord": ["48.141286", "-123.413964"], "ctaf": "122.975"},
     "KNRA": { "pre": ["NRA"], "callsign": "Coupeville Naval Outlying Field", "coord": ["48.19056", "-122.63028"], "ctaf": "122.800"},
-    "KNUW": { "pre": ["NUW"], "callsign": "Whidbey Island NAS/Ault Field", "coord": ["48.351833", "-122.655939"], "ctaf": "127.900"},
+    "KNUW": { "pre": ["NUW"], "callsign": "Whidbey", "coord": ["48.351833", "-122.655939"], "ctaf": "127.900", "topdown": ["NUW", "12", "01", "16"]},
     "KOKH": { "pre": ["OKH"], "callsign": "DeLaurentis", "coord": ["48.251528", "-122.673667"], "ctaf": "122.800"},
-    "KOLM": { "pre": ["OLM"], "callsign": "Olympia Rgnl", "coord": ["46.9705", "-122.902208"], "ctaf": "124.400"},
+    "KOLM": { "pre": ["OLM"], "callsign": "Olympia", "coord": ["46.9705", "-122.902208"], "ctaf": "124.400", "major": "KSEA"},
     "KOMK": { "pre": ["OMK"], "callsign": "Omak", "coord": ["48.464403", "-119.51805"], "ctaf": "122.800"},
     "KONP": { "pre": ["ONP"], "callsign": "Newport Muni", "coord": ["44.580361", "-124.057917"], "ctaf": "122.800"},
     "KORS": { "pre": ["ORS"], "callsign": "Orcas Island", "coord": ["48.708333", "-122.910583"], "ctaf": "128.250"},
-    "KOTH": { "pre": ["OTH"], "callsign": "Southwest Oregon Rgnl", "coord": ["43.416944", "-124.247028"], "ctaf": "118.450"},
-    "KPAE": { "pre": ["PAE"], "callsign": "Seattle Paine Field Intl", "coord": ["47.907639", "-122.281583"], "ctaf": "132.950"},
-    "KPDT": { "pre": ["PDT"], "callsign": "Eastern Oregon Rgnl", "coord": ["45.695056", "-118.841444"], "ctaf": "119.700"},
+    "KOTH": { "pre": ["OTH"], "callsign": "North Bend", "coord": ["43.416944", "-124.247028"], "ctaf": "118.450", "topdown": ["36", "06", "15", "14", "16"]},
+    "KPAE": { "pre": ["PAE"], "callsign": "Paine", "coord": ["47.907639", "-122.281583"], "ctaf": "132.950", "major": "KSEA"},
+    "KPDT": { "pre": ["PDT"], "callsign": "Pendleton", "coord": ["45.695056", "-118.841444"], "ctaf": "119.700", "major": "KPSC"},
     "KPFC": { "pre": ["PFC"], "callsign": "Pacific City State", "coord": ["45.2", "-123.96639"], "ctaf": "122.900"},
     "KPLU": { "pre": ["PLU"], "callsign": "Pierce County/Thun Field", "coord": ["47.10392", "-122.2872"], "ctaf": "122.700"},
-    "KPSC": { "pre": ["PSC"], "callsign": "Tri-Cities", "coord": ["46.264692", "-119.119039"], "ctaf": "135.300"},
+    "KPSC": { "pre": ["PSC"], "callsign": "Tri-Cities", "coord": ["46.264692", "-119.119039"], "ctaf": "135.300", "topdown": ["PSC", "GEG", "09", "08", "06", "47", "48", "01", "16"]},
     "KPUW": { "pre": ["PUW"], "callsign": "Pullman/Moscow Rgnl.", "coord": ["46.743861", "-117.109583"], "ctaf": "122.800"},
     "KPWT": { "pre": ["PWT"], "callsign": "Bremerton Ntl", "coord": ["47.49025", "-122.764806"], "ctaf": "123.050"},
     "KRBG": { "pre": ["RBG"], "callsign": "Roseburg Rgnl.", "coord": ["43.238778", "-123.355861"], "ctaf": "122.800"},
     "KRDM": { "pre": ["RDM"], "callsign": "Roberts Field", "coord": ["44.254069", "-121.149971"], "ctaf": "124.500"},
     "KRLD": { "pre": ["RLD"], "callsign": "Richland", "coord": ["46.305639", "-119.304194"], "ctaf": "122.700"},
-    "KRNT": { "pre": ["RNT"], "callsign": "Renton Muni", "coord": ["47.493139", "-122.21575"], "ctaf": "124.700"},
-    "KSFF": { "pre": ["SFF"], "callsign": "Felts Field", "coord": ["47.682819", "-117.322558"], "ctaf": "132.500"},
+    "KRNT": { "pre": ["RNT"], "callsign": "Renton", "coord": ["47.493139", "-122.21575"], "ctaf": "124.700", "major": "KSEA"},
+    "KSFF": { "pre": ["SFF"], "callsign": "Felts", "coord": ["47.682819", "-117.322558"], "ctaf": "132.500", "major": "KGEG"},
     "KSHN": { "pre": ["SHN"], "callsign": "Sanderson Field", "coord": ["47.233558", "-123.147556"], "ctaf": "122.800"},
     "KSIY": { "pre": ["SIY"], "callsign": "Siskiyou Co", "coord": ["41.78145", "-122.468106"], "ctaf": "123.000"},
-    "KSKA": { "pre": ["SKA"], "callsign": "Fairchild AFB", "coord": ["47.615058", "-117.655772"], "ctaf": "120.350"},
-    "KSLE": { "pre": ["SLE"], "callsign": "McNary Field", "coord": ["44.909528", "-123.0025"], "ctaf": "119.100"},
+    "KSKA": { "pre": ["SKA"], "callsign": "Fairchild", "coord": ["47.615058", "-117.655772"], "ctaf": "120.350", "major": "KGEG"},
+    "KSLE": { "pre": ["SLE"], "callsign": "Salem", "coord": ["44.909528", "-123.0025"], "ctaf": "119.100", "topdown": ["06", "04", "42", "16"]},
     "KSPB": { "pre": ["SPB"], "callsign": "Scappoose", "coord": ["45.771028", "-122.861833"], "ctaf": "122.800"},
     "KSZT": { "pre": ["SZT"], "callsign": "Sandpoint", "coord": ["48.299528", "-116.560139"], "ctaf": "122.700"},
-    "KTCM": { "pre": ["TCM"], "callsign": "McChord Field", "coord": ["47.137667", "-122.476461"], "ctaf": "124.800"},
+    "KTCM": { "pre": ["TCM"], "callsign": "McChord", "coord": ["47.137667", "-122.476461"], "ctaf": "124.800", "major": "KSEA"},
     "KTDO": { "pre": ["TDO"], "callsign": "South Lewis Co", "coord": ["46.48306", "-122.79972"], "ctaf": "122.900"},
     "KTHM": { "pre": ["THM"], "callsign": "Thompson Falls", "coord": ["47.573497", "-115.280656"], "ctaf": "122.900"},
-    "KTIW": { "pre": ["TIW"], "callsign": "Tacoma Narrows", "coord": ["47.267931", "-122.5781"], "ctaf": "118.500"},
+    "KTIW": { "pre": ["TIW"], "callsign": "Tacoma", "coord": ["47.267931", "-122.5781"], "ctaf": "118.500", "major": "KSEA"},
     "KTMK": { "pre": ["TMK"], "callsign": "Tillamook", "coord": ["45.41825", "-123.814389"], "ctaf": "122.800"},
-    "KTTD": { "pre": ["TTD"], "callsign": "Portland-Troutdale", "coord": ["45.549361", "-122.40125"], "ctaf": "120.900"},
+    "KTTD": { "pre": ["TTD"], "callsign": "Troutdale", "coord": ["45.549361", "-122.40125"], "ctaf": "120.900", "major": "KPDX"},
     "KUAO": { "pre": ["UAO"], "callsign": "Aurora State", "coord": ["45.247139", "-122.770056"], "ctaf": "120.350"},
     "KUIL": { "pre": ["UIL"], "callsign": "Quillayute", "coord": ["47.9375", "-124.555"], "ctaf": "122.900"},
     "KVUO": { "pre": ["VUO"], "callsign": "Pearson Field", "coord": ["45.620453", "-122.656489"], "ctaf": "119.00"},
-    "KYKM": { "pre": ["YKM"], "callsign": "Yakima Air Terminal/McAllister Field", "coord": ["46.568169", "-120.544058"], "ctaf": "133.250"},
-    "KSEA": { "pre": ["SEA"], "callsign": "Seattle-Tacoma Intl", "coord": ["47.448983", "-122.309314"], "runways": ["16", "34"], "ctaf": "119.900"},
-    "KPDX": { "pre": ["PDX"], "callsign": "Portland Intl", "coord": ["45.588722", "-122.5975"], "runways": ["28", "10"], "ctaf": "123.775"}
+    "KYKM": { "pre": ["YKM"], "callsign": "Yakima", "coord": ["46.568169", "-120.544058"], "ctaf": "133.250", "topdown": ["YKM", "PSC", "GEG", "09", "08", "06", "47", "48", "01", "16"]},
+    "KSEA": { "pre": ["SEA"], "callsign": "Seattle", "coord": ["47.448983", "-122.309314"], "runways": ["16", "34"], "ctaf": "119.900", "topdown": ["S46", "01", "16"]},
+    "KPDX": { "pre": ["PDX"], "callsign": "Portland", "coord": ["45.588722", "-122.5975"], "runways": ["28", "10"], "ctaf": "123.775", "topdown": ["P80", "06", "16"]}
   }
 }
