@@ -3165,7 +3165,7 @@
     "06": { "callsign": "Seattle Center", "frequency": "125.800", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FFD54A" }] },
     "34": { "callsign": "Seattle Center", "frequency": "119.650", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FF7A7A" }] },
     "35": { "callsign": "Seattle Center", "frequency": "126.150", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FF66CC" }] },
-    "16": { "callsign": "Seattle Center", "frequency": "135.450", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FFFF00" }] },
+    "16": { "callsign": "Seattle Center", "frequency": "124.000", "type": "CTR", "pre": ["WPG"], "colours": [{ "hex": "#FFFF00" }] },
     "42": { "callsign": "Seattle Center", "frequency": "132.075", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FFC800" }] },
     "46": { "callsign": "Seattle Center", "frequency": "121.350", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#33FF66" }] },
     "08": { "callsign": "Seattle Center", "frequency": "123.950", "type": "CTR", "pre": ["SEA"], "colours": [{ "hex": "#FF3300" }] },
