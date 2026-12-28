@@ -1,0 +1,91 @@
+{
+  "positions": {
+    "06": { "callsign": "Denver Center", "frequency": "128.650", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "11": { "callsign": "Denver Center", "frequency": "120.475", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "12": { "callsign": "Denver Center", "frequency": "125.350", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "13": { "callsign": "Denver Center", "frequency": "126.500", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "26": { "callsign": "Denver Center", "frequency": "119.850", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "36": { "callsign": "Denver Center", "frequency": "118.575", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "68": { "callsign": "Denver Center", "frequency": "127.550", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+    "77": { "callsign": "Denver Center", "frequency": "120.475", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#e34b29"}] },
+
+    "07": { "callsign": "Denver Center", "frequency": "133.950", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "08": { "callsign": "Denver Center", "frequency": "127.025", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "17": { "callsign": "Denver Center", "frequency": "127.650", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "19": { "callsign": "Denver Center", "frequency": "132.500", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "61": { "callsign": "Denver Center", "frequency": "126.875", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+
+    "27": { "callsign": "Denver Center", "frequency": "133.400", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#deaf23"}] },
+    "28": { "callsign": "Denver Center", "frequency": "134.125", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#deaf23"}] },
+    "29": { "callsign": "Denver Center", "frequency": "132.225", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#deaf23"}] },
+    "41": { "callsign": "Denver Center", "frequency": "128.375", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#deaf23"}] },
+
+    "23": { "callsign": "Denver Center", "frequency": "118.225", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#309df0"}] },
+    "25": { "callsign": "Denver Center", "frequency": "133.525", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#309df0"}] },
+    "37": { "callsign": "Denver Center", "frequency": "125.675", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#309df0"}] },
+    
+    "09": { "callsign": "Denver Center", "frequency": "126.325", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+    "15": { "callsign": "Denver Center", "frequency": "118.475", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+    "16": { "callsign": "Denver Center", "frequency": "120.575", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+    "31": { "callsign": "Denver Center", "frequency": "127.950", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+    "32": { "callsign": "Denver Center", "frequency": "133.675", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+    "33": { "callsign": "Denver Center", "frequency": "134.575", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+    "35": { "callsign": "Denver Center", "frequency": "135.025", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#db0d9d"}] },
+
+    "03": { "callsign": "Denver Center", "frequency": "126.725", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+    "04": { "callsign": "Denver Center", "frequency": "135.125", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+    "05": { "callsign": "Denver Center", "frequency": "132.850", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+    "14": { "callsign": "Denver Center", "frequency": "128.325", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+    "21": { "callsign": "Denver Center", "frequency": "125.900", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+    "22": { "callsign": "Denver Center", "frequency": "132.100", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+    "34": { "callsign": "Denver Center", "frequency": "133.175", "pre": ["DEN"], "type": "CTR", "colours": [{"hex": "#ded123"}] },
+
+
+    "ASE": { "callsign": "Aspen Approach", "pre": ["ASE"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "COS": { "callsign": "Springs Approach", "pre": ["COS"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "CPR": { "callsign": "Casper Approach", "pre": ["CPR"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "CYS": { "callsign": "Cheyenne Approach", "pre": ["CYS"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "DENA": { "callsign": "Denver Approach", "pre": ["DEN"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "DEND": { "callsign": "Denver Departure", "pre": ["DEN"], "type": "DEP", "colours": [{"hex": "#ffffff"}] },
+    "GJT": { "callsign": "Denver Approach", "pre": ["GJT"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "RCA": { "callsign": "Ellsworth Approach", "pre": ["RCA"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "PUB": { "callsign": "Denver Approach", "pre": ["PUB"], "type": "APP", "colours": [{"hex": "#ffffff"}] }
+  },
+  "extend": {
+    "maps": [
+      {
+          "suffix": ["APP", "DEP", "CTR", "TMU"],
+          "map": {
+            "ASE": "ASE",
+            "COS": "COS",
+            "CPR": "CPR",
+            "CYS": "CYS",
+            "DEN": "DEND",
+            "GJT": "GJT",
+            "RCA": "RCA",
+            "PUB": "PUB"
+          }
+      }
+    ]
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
