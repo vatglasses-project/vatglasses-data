@@ -100,7 +100,7 @@
         "PCA":{ "callsign": "Picacho Tower", "frequency": "126.200", "type": "TWR", "pre": [ "PCA" ], "colours": [{ "hex": "#336699"}]}
     },
     "callsigns": {
-        "DEL": { "": "Delivery" },
+        "DEL": { "": "Clearance" },
         "GND": { "": "Ground" },
         "TWR": { "": "Tower" },
         "APP": { "": "Approach" },

@@ -203,7 +203,7 @@
   },
     "callsigns": {
       "DEL": {
-        "": "Delivery"
+        "": "Radio"
       },
       "GND": {
         "": "Ground"

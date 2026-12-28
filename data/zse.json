@@ -3193,7 +3193,7 @@
     "MWH": { "callsign": "Grant County Approach", "frequency": "126.400", "type": "APP", "pre": ["MWH"], "colours": [{ "hex": "#FFB366" }] }
 },
   "callsigns": {
-    "DEL": { "": "Delivery" },
+    "DEL": { "": "Clearance" },
     "GND": { "": "Ground" },
     "TWR": { "": "Tower" },
     "APP": { "": "Approach" },

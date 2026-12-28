@@ -380,7 +380,7 @@
     }
   },
   "callsigns": {
-    "DEL": {"": "Delivery"  },
+    "DEL": {"": "Clearance"  },
     "GND": {"": "Ground"    },
     "TWR": {"": "Tower"     },
     "APP": {"": "Arrivals"  },
