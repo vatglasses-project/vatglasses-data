@@ -91,7 +91,7 @@
         "TWR": { "": "Tower" },
         "GND": { "": "Ground" },
         "RMP": { "": "Ramp" },
-        "DEL": { "": "Delivery" }
+        "DEL": { "": "Clearance" }
     }
 
 }
