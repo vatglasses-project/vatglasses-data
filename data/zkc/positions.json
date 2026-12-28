@@ -1,0 +1,81 @@
+{
+  "positions": {
+    "02": { "callsign": "Kansas City Center", "frequency": "132.250", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a8a1f" }] },
+    "03": { "callsign": "Kansas City Center", "frequency": "124.975", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a8a1f" }] },
+    "06": { "callsign": "Kansas City Center", "frequency": "133.200", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "07": { "callsign": "Kansas City Center", "frequency": "132.825", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "12": { "callsign": "Kansas City Center", "frequency": "135.050", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
+    "14": { "callsign": "Kansas City Center", "frequency": "120.825", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
+    "20": { "callsign": "Kansas City Center", "frequency": "134.300", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "21": { "callsign": "Kansas City Center", "frequency": "120.725", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "22": { "callsign": "Kansas City Center", "frequency": "133.450", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "23": { "callsign": "Kansas City Center", "frequency": "134.675", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "24": { "callsign": "Kansas City Center", "frequency": "125.175", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "26": { "callsign": "Kansas City Center", "frequency": "133.800", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "27": { "callsign": "Kansas City Center", "frequency": "127.625", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a8a1f" }] },
+    "28": { "callsign": "Kansas City Center", "frequency": "133.475", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "29": { "callsign": "Kansas City Center", "frequency": "132.650", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "30": { "callsign": "Kansas City Center", "frequency": "119.475", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "31": { "callsign": "Kansas City Center", "frequency": "125.675", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "32": { "callsign": "Kansas City Center", "frequency": "134.625", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "33": { "callsign": "Kansas City Center", "frequency": "126.975", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "40": { "callsign": "Kansas City Center", "frequency": "125.250", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "41": { "callsign": "Kansas City Center", "frequency": "134.725", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "42": { "callsign": "Kansas City Center", "frequency": "125.550", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "44": { "callsign": "Kansas City Center", "frequency": "123.800", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "46": { "callsign": "Kansas City Center", "frequency": "127.900", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "47": { "callsign": "Kansas City Center", "frequency": "125.425", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "48": { "callsign": "Kansas City Center", "frequency": "127.725", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#7a2a8a" }] },
+    "50": { "callsign": "Kansas City Center", "frequency": "126.225", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "52": { "callsign": "Kansas City Center", "frequency": "134.500", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "53": { "callsign": "Kansas City Center", "frequency": "128.350", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#22d3ee" }] },
+    "54": { "callsign": "Kansas City Center", "frequency": "127.475", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
+    "58": { "callsign": "Kansas City Center", "frequency": "124.300", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
+    "62": { "callsign": "Kansas City Center", "frequency": "127.800", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a8a1f" }] },
+    "66": { "callsign": "Kansas City Center", "frequency": "120.200", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "67": { "callsign": "Kansas City Center", "frequency": "124.200", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "68": { "callsign": "Kansas City Center", "frequency": "125.200", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a5a2b" }] },
+    "72": { "callsign": "Kansas City Center", "frequency": "128.800", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a8a1f" }] },
+    "84": { "callsign": "Kansas City Center", "frequency": "133.150", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "90": { "callsign": "Kansas City Center", "frequency": "132.875", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
+    "92": { "callsign": "Kansas City Center", "frequency": "133.725", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "94": { "callsign": "Kansas City Center", "frequency": "125.725", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "97": { "callsign": "Kansas City Center", "frequency": "118.125", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#8a8a1f" }] },
+    "98": { "callsign": "Kansas City Center", "frequency": "133.225", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
+
+    "END": { "callsign": "Vance Approach", "pre": ["END"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "ICT": { "callsign": "Wichita Approach", "pre": ["ICT"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "MCIA": { "callsign": "Kansas City Approach", "pre": ["KC"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "MCID": { "callsign": "Kansas City Departure", "pre": ["KC"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "MZU": { "callsign": "Mizzu Approach", "frequency": "124.375", "pre": ["MZU"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "PIA": { "callsign": "St. Louis Approach", "pre": ["PIA"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SGF": { "callsign": "Springfield Approach", "frequency": "124.950", "pre": ["SGF"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SPI": { "callsign": "St. Louis Approach", "frequency": "126.150", "pre": ["SPI"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "STJ": { "callsign": "St. Joseph Approach", "pre": ["STJ"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "STLA": { "callsign": "St. Louis Approach", "pre": ["STL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "STLD": { "callsign": "St. Louis Departure", "pre": ["STL"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "SZL": { "callsign": "Whiteman Approach", "pre": ["SZL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "TUL": { "callsign": "Tulsa Approach", "pre": ["TUL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "T75": { "callsign": "St. Louis Approach", "pre": ["T75"], "type": "APP", "colours": [{ "hex": "#ffffff" }] }
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
