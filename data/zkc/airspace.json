@@ -538,7 +538,7 @@
         },
         "02": {
             "id": "Flint Hills - ICT (02)",
-            "group": "UNKNOWN",
+            "group": "ZKC",
             "sectors": [
                 {
                     "min": 236,
@@ -559,7 +559,7 @@
         },
         "03": {
             "id": "Flint Hills - EMP (03)",
-            "group": "UNKNOWN",
+            "group": "ZKC",
             "parent": "02",
             "sectors": [
                 {
@@ -581,7 +581,7 @@
         },
         "06": {
             "id": "Prairie - ANY (06)",
-            "group": "UNKNOWN",
+            "group": "ZKC",
             "parent": "20",
             "sectors": [
                 {
