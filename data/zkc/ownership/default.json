@@ -61,6 +61,7 @@
     },
     "airports": {
         "KALN": { "major": "KSTL" },
+        "KBBG": { "major": "KSGF"},
         "KBEC": { "major": "KICT"},
         "KBLV": { "major": "KSTL" },
         "KBMI": { "sector": "PIA" },

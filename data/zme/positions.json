@@ -1,0 +1,72 @@
+{
+  "positions": {
+    "01":  { "callsign": "Memphis Center", "frequency": "128.475", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "02":  { "callsign": "Memphis Center", "frequency": "126.100", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "03":  { "callsign": "Memphis Center", "frequency": "126.850", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "04":  { "callsign": "Memphis Center", "frequency": "120.075", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "05":  { "callsign": "Memphis Center", "frequency": "133.650", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "07":  { "callsign": "Memphis Center", "frequency": "134.650", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "12":  { "callsign": "Memphis Center", "frequency": "128.500", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "13":  { "callsign": "Memphis Center", "frequency": "120.800", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "15":  { "callsign": "Memphis Center", "frequency": "135.300", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "19":  { "callsign": "Memphis Center", "frequency": "133.025", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "20":  { "callsign": "Memphis Center", "frequency": "125.475", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "21":  { "callsign": "Memphis Center", "frequency": "132.425", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "22":  { "callsign": "Memphis Center", "frequency": "132.550", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "25":  { "callsign": "Memphis Center", "frequency": "135.500", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "26":  { "callsign": "Memphis Center", "frequency": "126.450", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "27":  { "callsign": "Memphis Center", "frequency": "132.375", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "28":  { "callsign": "Memphis Center", "frequency": "118.625", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "30":  { "callsign": "Memphis Center", "frequency": "134.775", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "31":  { "callsign": "Memphis Center", "frequency": "127.375", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "32":  { "callsign": "Memphis Center", "frequency": "135.650", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "33":  { "callsign": "Memphis Center", "frequency": "127.975", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "34":  { "callsign": "Memphis Center", "frequency": "133.125", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "35":  { "callsign": "Memphis Center", "frequency": "135.225", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "40":  { "callsign": "Memphis Center", "frequency": "132.900", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "41":  { "callsign": "Memphis Center", "frequency": "133.850", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "43":  { "callsign": "Memphis Center", "frequency": "127.425", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "44":  { "callsign": "Memphis Center", "frequency": "124.925", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "45":  { "callsign": "Memphis Center", "frequency": "133.075", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "46":  { "callsign": "Memphis Center", "frequency": "128.275", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "60":  { "callsign": "Memphis Center", "frequency": "128.150", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "61":  { "callsign": "Memphis Center", "frequency": "124.125", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "62":  { "callsign": "Memphis Center", "frequency": "118.875", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "63":  { "callsign": "Memphis Center", "frequency": "124.275", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "65":  { "callsign": "Memphis Center", "frequency": "125.975", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "66":  { "callsign": "Memphis Center", "frequency": "132.500", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    "67":  { "callsign": "Memphis Center", "frequency": "135.875", "type": "CTR", "pre": ["MEM"], "colours": [{ "hex": "#56de37" }] },
+    
+    "M03A":  { "callsign": "Memphis Approach", "type": "APP", "pre": ["MEM"], "colours": [{ "hex": "#ffffff" }] },
+    "M03D":  { "callsign": "Memphis Departure", "type": "DEP", "pre": ["MEM"], "colours": [{ "hex": "#ffffff" }] },
+    "BNAA":  { "callsign": "Nashville Approach", "type": "APP", "pre": ["BNA"], "colours": [{ "hex": "#ffffff" }] },
+    "BNAD":  { "callsign": "Nashville Departure", "type": "DEP", "pre": ["BNA"], "colours": [{ "hex": "#ffffff" }] },
+    "LIT":  { "callsign": "Little Roack Approach", "type": "APP", "pre": ["LIT"], "colours": [{ "hex": "#ffffff" }] },
+    "CBM":  { "callsign": "Columbus Approach", "type": "APP", "pre": ["CBM"], "colours": [{ "hex": "#ffffff" }] },
+    "FSM":  { "callsign": "Razorback Approach", "type": "APP", "pre": ["FSM", "FYV"], "colours": [{ "hex": "#ffffff" }] },
+    "HOP":  { "callsign": "Campbell Approach", "type": "APP", "pre": ["HOP"], "colours": [{ "hex": "#ffffff" }] },
+    "HSV":  { "callsign": "Huntsville Approach", "type": "APP", "pre": ["HSV"], "colours": [{ "hex": "#ffffff" }] },
+    "JAN":  { "callsign": "Jackson Approach", "type": "APP", "pre": ["JAN"], "colours": [{ "hex": "#ffffff" }] },
+    "NMM":  { "callsign": "McCain Approach", "type": "APP", "pre": ["NMM"], "colours": [{ "hex": "#ffffff" }] }
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp" 
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure" 
+        }
+    }
+}
