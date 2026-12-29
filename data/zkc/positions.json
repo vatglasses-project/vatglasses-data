@@ -44,6 +44,7 @@
     "98": { "callsign": "Kansas City Center", "frequency": "133.225", "pre": ["KC"], "type": "CTR", "colours": [{ "hex": "#3a2ea1" }] },
 
     "END": { "callsign": "Vance Approach", "pre": ["END"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "FRI": { "callsign": "Marshall Approach", "pre": ["FRI"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
     "ICT": { "callsign": "Wichita Approach", "pre": ["ICT"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
     "MCIA": { "callsign": "Kansas City Approach", "pre": ["KC"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
     "MCID": { "callsign": "Kansas City Departure", "pre": ["KC"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
