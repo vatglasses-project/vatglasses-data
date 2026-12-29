@@ -1,0 +1,72 @@
+{
+  "positions": {
+    "27": { "callsign": "Fort Worth Center", "frequency": "123.925", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "28": { "callsign": "Fort Worth Center", "frequency": "133.875", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "29": { "callsign": "Fort Worth Center", "frequency": "135.250", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "30": { "callsign": "Fort Worth Center", "frequency": "126.325", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "32": { "callsign": "Fort Worth Center", "frequency": "127.000", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "34": { "callsign": "Fort Worth Center", "frequency": "133.500", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "35": { "callsign": "Fort Worth Center", "frequency": "128.400", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "37": { "callsign": "Fort Worth Center", "frequency": "124.875", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "38": { "callsign": "Fort Worth Center", "frequency": "132.200", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "40": { "callsign": "Fort Worth Center", "frequency": "133.100", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "42": { "callsign": "Fort Worth Center", "frequency": "134.475", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "46": { "callsign": "Fort Worth Center", "frequency": "135.750", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "47": { "callsign": "Fort Worth Center", "frequency": "124.525", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "48": { "callsign": "Fort Worth Center", "frequency": "132.975", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "49": { "callsign": "Fort Worth Center", "frequency": "132.450", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "50": { "callsign": "Fort Worth Center", "frequency": "135.450", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "51": { "callsign": "Fort Worth Center", "frequency": "135.175", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "53": { "callsign": "Fort Worth Center", "frequency": "124.750", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "61": { "callsign": "Fort Worth Center", "frequency": "120.275", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "62": { "callsign": "Fort Worth Center", "frequency": "127.150", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "63": { "callsign": "Fort Worth Center", "frequency": "127.450", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "64": { "callsign": "Fort Worth Center", "frequency": "126.450", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "65": { "callsign": "Fort Worth Center", "frequency": "128.325", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "75": { "callsign": "Fort Worth Center", "frequency": "127.950", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "82": { "callsign": "Fort Worth Center", "frequency": "132.075", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "83": { "callsign": "Fort Worth Center", "frequency": "132.025", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "86": { "callsign": "Fort Worth Center", "frequency": "120.475", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "89": { "callsign": "Fort Worth Center", "frequency": "134.025", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "90": { "callsign": "Fort Worth Center", "frequency": "126.575", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "93": { "callsign": "Fort Worth Center", "frequency": "120.775", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "94": { "callsign": "Fort Worth Center", "frequency": "132.925", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+    "96": { "callsign": "Fort Worth Center", "frequency": "133.300", "pre": ["FTW"], "type": "CTR", "colours": [{ "hex": "#2f7a45" }] },
+
+    "SHV": { "callsign": "Shreveport Approach", "pre": ["SHV"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "OKC": { "callsign": "Oke City Approach", "pre": ["OKC"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "LBB": { "callsign": "Lubbock Approach", "pre": ["LBB"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "MAF": { "callsign": "Midland Approach", "pre": ["MAF"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SJT": { "callsign": "San Angelo Approach", "pre": ["SJT"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "ABI": { "callsign": "Abilene Approach", "pre": ["ABI"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "D10A": { "callsign": "Lone Star Approach", "pre": ["D10"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "D10D": { "callsign": "Lone Star Departure", "pre": ["D10"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "GRK": { "callsign": "Gray Approach", "pre": ["GRK"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SPS": { "callsign": "Sheppard Approach", "pre": ["SPS"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "MLU": { "callsign": "Monroe Approach", "pre": ["MLU"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "GGG": { "callsign": "Longview Approach", "pre": ["GGG"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "ACT": { "callsign": "Waco Approach", "pre": ["ACT"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "FSI": { "callsign": "Fort Sill Approach", "pre": ["FSI"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "LTS": { "callsign": "Altus Approach", "pre": ["LTS"], "type": "APP", "colours": [{ "hex": "#ffffff" }] }
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
