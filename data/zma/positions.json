@@ -60,18 +60,17 @@
             {
                 "suffix": ["APP", "DEP", "CTR", "TMU"],
                 "map": {
-                    "ZMA":["ZMO" , "01", "02", "15", "17", "18", "19", "21", "40", "41", "42", "44", "61","04", "20", "22", "23", "46", "47", "64", "65", "66", "67", "68", "43", "58", "59", "60", "62", "63" , "05", "06", "07", "08", "24", "25", "89", "MIA", "TPA", "PBI", "RSW", "NQX"],
-                    "Atlantic Area": ["01", "02", "15", "17", "18", "19", "21"],
-                    "Caribbean Area": ["40", "41", "42", "44", "61"],
-                    "Costal Area": ["04", "20", "22", "23"],
-                    "Everglades Area": ["46", "47", "64", "65", "66", "67", "68"],
-                    "Ocean Area": ["ZMO", "43", "58", "59", "60", "62", "63"],
-                    "WestSide Costal Area": ["05", "06", "07", "08", "24", "25", "89"],
-                    "MIA TRACON": "MIA",
+                    "Atlantic Area": "21",
+                    "Caribbean Area": "41",
+                    "Coastal Area": "04",
+                    "Everglades Area": "46",
+                    "Ocean Area": "62",
+                    "Westside Coastal Area": "06",
+                    "MIA TRACON": "MIAA",
                     "TPA TRACON": "TPA",
-                    "PBI RAPCON": "PBI",
-                    "RSW RAPCON": "RSW",
-                    "NQX RAPCON": "NQX"
+                    "PBI TRACON": "PBI",
+                    "RSW TRACON": "RSW",
+                    "NQX RATCF": "NQX"
                 }
             }
         ]
