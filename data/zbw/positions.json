@@ -1,0 +1,71 @@
+{
+  "positions": {
+    "37":  { "callsign": "Boston Center", "frequency": "134.700", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "22":  { "callsign": "Boston Center", "frequency": "121.350", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "38":  { "callsign": "Boston Center", "frequency": "135.325", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#1851f0" }] },
+    "02":  { "callsign": "Boston Center", "frequency": "134.950", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "47":  { "callsign": "Boston Center", "frequency": "133.425", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "46":  { "callsign": "Boston Center", "frequency": "126.225", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#1851f0" }] },
+    "39":  { "callsign": "Boston Center", "frequency": "128.325", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "21":  { "callsign": "Boston Center", "frequency": "132.650", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "18":  { "callsign": "Boston Center", "frequency": "128.750", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "07":  { "callsign": "Boston Center", "frequency": "127.650", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "32":  { "callsign": "Boston Center", "frequency": "135.800", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "19":  { "callsign": "Boston Center", "frequency": "134.000", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#56de37" }] },
+    "24":  { "callsign": "Boston Center", "frequency": "127.375", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "36":  { "callsign": "Boston Center", "frequency": "123.750", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#deaf23" }] },
+    "31":  { "callsign": "Boston Center", "frequency": "124.525", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "23":  { "callsign": "Boston Center", "frequency": "133.250", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "20":  { "callsign": "Boston Center", "frequency": "125.575", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "01":  { "callsign": "Boston Center", "frequency": "128.050", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "52":  { "callsign": "Boston Center", "frequency": "135.700", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "17":  { "callsign": "Boston Center", "frequency": "133.450", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "16":  { "callsign": "Boston Center", "frequency": "128.200", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#db0d9d" }] },
+    "06":  { "callsign": "Boston Center", "frequency": "128.100", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "53":  { "callsign": "Boston Center", "frequency": "118.825", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "34":  { "callsign": "Boston Center", "frequency": "124.850", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "10":  { "callsign": "Boston Center", "frequency": "124.125", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "49":  { "callsign": "Boston Center", "frequency": "132.300", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "05":  { "callsign": "Boston Center", "frequency": "134.300", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "15":  { "callsign": "Boston Center", "frequency": "124.250", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "09":  { "callsign": "Boston Center", "frequency": "123.875", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "08":  { "callsign": "Boston Center", "frequency": "135.250", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "PKR": { "callsign": "Boston Center", "frequency": "122.400", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "RCO": { "callsign": "Boston Center", "frequency": "129.450", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "TMU": { "callsign": "Boston Center", "frequency": "127.650", "pre": ["BOS"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+  
+    "A90N": { "callsign": "Boston Approach", "frequency": "118.250", "pre": ["A90"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "A90S": { "callsign": "Boston Approach", "frequency": "133.000", "pre": ["A90"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "BOS": { "callsign": "Boston Approach", "pre": ["BOS"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "ACK": { "callsign": "Boston Approach", "pre": ["ACK"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "MHT": { "callsign": "Boston Approach", "pre": ["MHT"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "PVD": { "callsign": "Providence Approach", "pre": ["PVD"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "Y90": { "callsign": "Bradley Approach", "pre": ["Y90", "BDL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "ALB": { "callsign": "Albany Approach", "pre": ["ALB"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SYR": { "callsign": "Syracuse Approach", "pre": ["SYR"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "BTV": { "callsign": "Burlington Approach", "pre": ["BUR"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "BGR": { "callsign": "Bangor Approach", "pre": ["BGR"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "PWM": { "callsign": "Portland Approach", "pre": ["PWM"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "GTB": { "callsign": "Wheeler-Sack Approach", "pre": ["GTB"], "type": "APP", "colours": [{ "hex": "#ffffff" }] }    
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
