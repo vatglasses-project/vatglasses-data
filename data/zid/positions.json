@@ -1,0 +1,64 @@
+{
+  "positions": {
+    "17": { "callsign": "Indianapolis Center", "frequency": "128.300", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "18": { "callsign": "Indianapolis Center", "frequency": "124.775", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "19": { "callsign": "Indianapolis Center", "frequency": "121.175", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "20": { "callsign": "Indianapolis Center", "frequency": "126.375", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "21": { "callsign": "Indianapolis Center", "frequency": "124.625", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "22": { "callsign": "Indianapolis Center", "frequency": "123.925", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "24": { "callsign": "Indianapolis Center", "frequency": "125.550", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "25": { "callsign": "Indianapolis Center", "frequency": "126.575", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "26": { "callsign": "Indianapolis Center", "frequency": "124.225", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "30": { "callsign": "Indianapolis Center", "frequency": "124.450", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "31": { "callsign": "Indianapolis Center", "frequency": "120.475", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "32": { "callsign": "Indianapolis Center", "frequency": "128.075", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "33": { "callsign": "Indianapolis Center", "frequency": "124.525", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "34": { "callsign": "Indianapolis Center", "frequency": "119.550", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "35": { "callsign": "Indianapolis Center", "frequency": "132.200", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "66": { "callsign": "Indianapolis Center", "frequency": "128.375", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "69": { "callsign": "Indianapolis Center", "frequency": "135.575", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "75": { "callsign": "Indianapolis Center", "frequency": "125.125", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "77": { "callsign": "Indianapolis Center", "frequency": "125.075", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "81": { "callsign": "Indianapolis Center", "frequency": "132.525", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "82": { "callsign": "Indianapolis Center", "frequency": "133.050", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "83": { "callsign": "Indianapolis Center", "frequency": "128.225", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "84": { "callsign": "Indianapolis Center", "frequency": "134.675", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "85": { "callsign": "Indianapolis Center", "frequency": "119.525", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "86": { "callsign": "Indianapolis Center", "frequency": "124.575", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "87": { "callsign": "Indianapolis Center", "frequency": "132.825", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "88": { "callsign": "Indianapolis Center", "frequency": "120.575", "pre": ["IND"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+  
+    "EVV": { "callsign": "Evansville Approach", "pre": ["EVV"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SDFA": { "callsign": "Louisville Approach", "pre": ["SDF"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SDFD": { "callsign": "Louisville Departure", "pre": ["SDF"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "LEX": { "callsign": "Lexington Approach", "pre": ["LEX"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "CVGA": { "callsign": "Cincinnati Approach", "pre": ["CVG"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "CVGD": { "callsign": "Cincinnati Departure", "pre": ["CVG"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "CRW": { "callsign": "Charleston Approach", "pre": ["CRW"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "CMH": { "callsign": "Columbus Approach", "pre": ["CMH"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "INDA": { "callsign": "Indianapolis Approach", "pre": ["IND"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "INDD": { "callsign": "Indianapolis Departure", "pre": ["IND"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "HUF": { "callsign": "Hulman Approach", "pre": ["HUF"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "HTS": { "callsign": "Huntingdon Approach", "pre": ["HTS"], "type": "APP", "colours": [{ "hex": "#ffffff" }] }
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
