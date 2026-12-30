@@ -1,0 +1,75 @@
+{
+  "positions": {
+    "01": { "callsign": "Minneapolis Center", "frequency": "134.600", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "02": { "callsign": "Minneapolis Center", "frequency": "132.900", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "03": { "callsign": "Minneapolis Center", "frequency": "133.550", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "04": { "callsign": "Minneapolis Center", "frequency": "124.400", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "05": { "callsign": "Minneapolis Center", "frequency": "125.300", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "06": { "callsign": "Minneapolis Center", "frequency": "134.300", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "07": { "callsign": "Minneapolis Center", "frequency": "132.350", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "08": { "callsign": "Minneapolis Center", "frequency": "135.000", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "09": { "callsign": "Minneapolis Center", "frequency": "125.500", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "10": { "callsign": "Minneapolis Center", "frequency": "121.050", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "11": { "callsign": "Minneapolis Center", "frequency": "133.400", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "12": { "callsign": "Minneapolis Center", "frequency": "132.425", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "13": { "callsign": "Minneapolis Center", "frequency": "133.450", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "15": { "callsign": "Minneapolis Center", "frequency": "135.700", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "16": { "callsign": "Minneapolis Center", "frequency": "133.750", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "17": { "callsign": "Minneapolis Center", "frequency": "134.250", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "18": { "callsign": "Minneapolis Center", "frequency": "128.675", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "19": { "callsign": "Minneapolis Center", "frequency": "119.875", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "20": { "callsign": "Minneapolis Center", "frequency": "128.425", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "21": { "callsign": "Minneapolis Center", "frequency": "134.850", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "22": { "callsign": "Minneapolis Center", "frequency": "134.550", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "23": { "callsign": "Minneapolis Center", "frequency": "127.600", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "24": { "callsign": "Minneapolis Center", "frequency": "124.200", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "25": { "callsign": "Minneapolis Center", "frequency": "134.750", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "26": { "callsign": "Minneapolis Center", "frequency": "119.400", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "27": { "callsign": "Minneapolis Center", "frequency": "119.600", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "29": { "callsign": "Minneapolis Center", "frequency": "124.875", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "30": { "callsign": "Minneapolis Center", "frequency": "135.775", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "33": { "callsign": "Minneapolis Center", "frequency": "125.100", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "36": { "callsign": "Minneapolis Center", "frequency": "134.000", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "37": { "callsign": "Minneapolis Center", "frequency": "128.000", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "38": { "callsign": "Minneapolis Center", "frequency": "123.975", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "39": { "callsign": "Minneapolis Center", "frequency": "135.100", "pre": ["MSP"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+  
+    "BIS": { "callsign": "Bismarck Approach", "pre": ["BIS"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "DLH": { "callsign": "Duluth Approach", "pre": ["DLH"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "DSMA": { "callsign": "Des Moines Approach", "pre": ["DSM"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "DSMD": { "callsign": "Des Moines Departure", "pre": ["DSM"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "ALO": { "callsign": "Des Moines Approach", "frequency": "118.900", "pre": ["DSM"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "FAR": { "callsign": "Fargo Approach", "pre": ["FAR"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "FSD": { "callsign": "Sioux Falls Approach", "pre": ["FSD"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "RDR": { "callsign": "Grand Forks Approach", "pre": ["RDR"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "GRB": { "callsign": "Green Bay Approach", "pre": ["GRB"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "MIB": { "callsign": "Minot Approach", "pre": ["MIB"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "M98A": { "callsign": "Minneapolis Approach", "pre": ["MSP"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "M98D": { "callsign": "Minneapolis Departure", "pre": ["MSP"], "type": "DEP", "colours": [{ "hex": "#ffffff" }] },
+    "R90O": { "callsign": "Omaha Approach", "pre": ["OMA"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "R90L": { "callsign": "Omaha Approach", "pre": ["LNK"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "APN": { "callsign": "Alpena Approach", "pre": ["APN"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "RST": { "callsign": "Rochester Approach", "pre": ["RST"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SUX": { "callsign": "Sioux City Approach", "pre": ["SUX"], "type": "APP", "colours": [{ "hex": "#ffffff" }] }
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
