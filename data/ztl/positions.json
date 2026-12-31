@@ -1,0 +1,115 @@
+{
+    "positions": {
+        "01": { "callsign": "Atlanta Center", "frequency": "135.175", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#0099a1" }]},
+        "02": { "callsign": "Atlanta Center", "frequency": "126.825", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#0099a1" }]},
+        "03": { "callsign": "Atlanta Center", "frequency": "128.725", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#0099a1" }]},
+        "04": { "callsign": "Atlanta Center", "frequency": "134.950", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#0099a1" }]},
+        "05": { "callsign": "Atlanta Center", "frequency": "132.050", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "06": { "callsign": "Atlanta Center", "frequency": "133.175", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "08": { "callsign": "Atlanta Center", "frequency": "125.875", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "09": { "callsign": "Atlanta Center", "frequency": "120.450", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "10": { "callsign": "Atlanta Center", "frequency": "125.575", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "11": { "callsign": "Atlanta Center", "frequency": "128.025", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "12": { "callsign": "Atlanta Center", "frequency": "127.300", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "13": { "callsign": "Atlanta Center", "frequency": "120.550", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "14": { "callsign": "Atlanta Center", "frequency": "132.250", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "15": { "callsign": "Atlanta Center", "frequency": "126.775", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#007bff" }]},
+        "16": { "callsign": "Atlanta Center", "frequency": "134.200", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "18": { "callsign": "Atlanta Center", "frequency": "134.800", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "19": { "callsign": "Atlanta Center", "frequency": "123.950", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "20": { "callsign": "Atlanta Center", "frequency": "126.425", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "21": { "callsign": "Atlanta Center", "frequency": "134.500", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "22": { "callsign": "Atlanta Center", "frequency": "119.375", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "23": { "callsign": "Atlanta Center", "frequency": "124.325", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "24": { "callsign": "Atlanta Center", "frequency": "128.100", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "27": { "callsign": "Atlanta Center", "frequency": "125.825", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "28": { "callsign": "Atlanta Center", "frequency": "125.025", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "29": { "callsign": "Atlanta Center", "frequency": "128.800", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "30": { "callsign": "Atlanta Center", "frequency": "133.150", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "31": { "callsign": "Atlanta Center", "frequency": "135.350", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "32": { "callsign": "Atlanta Center", "frequency": "125.625", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "33": { "callsign": "Atlanta Center", "frequency": "124.425", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "34": { "callsign": "Atlanta Center", "frequency": "120.425", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "36": { "callsign": "Atlanta Center", "frequency": "124.875", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "37": { "callsign": "Atlanta Center", "frequency": "126.675", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "38": { "callsign": "Atlanta Center", "frequency": "133.100", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "39": { "callsign": "Atlanta Center", "frequency": "125.925", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "40": { "callsign": "Atlanta Center", "frequency": "134.075", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "41": { "callsign": "Atlanta Center", "frequency": "133.600", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "42": { "callsign": "Atlanta Center", "frequency": "120.725", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "43": { "callsign": "Atlanta Center", "frequency": "132.975", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#e34b29" }]},
+        "44": { "callsign": "Atlanta Center", "frequency": "132.625", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "45": { "callsign": "Atlanta Center", "frequency": "127.850", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "47": { "callsign": "Atlanta Center", "frequency": "134.550", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "48": { "callsign": "Atlanta Center", "frequency": "125.150", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "49": { "callsign": "Atlanta Center", "frequency": "121.350", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "50": { "callsign": "Atlanta Center", "frequency": "124.375", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "VALLEY": { "callsign": "Atlanta Center", "frequency": "127.500", "type": "CTR", "pre": [ "ATL" ], "colours": [{ "hex": "#66ff00" }]},
+        "A80": { "callsign": "Atlanta Approach", "type": "APP", "pre": [ "ATL" ], "colours": [{ "hex": "#ffffff" }]},
+        "AHN": { "callsign": "Atlanta Approach", "type": "APP", "pre": [ "AHN" ], "colours": [{ "hex": "#c42135" }]},
+        "CSG": { "callsign": "Atlanta Approach", "type": "APP", "pre": [ "CSG" ], "colours": [{ "hex": "#c42135" }]},
+        "MCN": { "callsign": "Atlanta Approach", "type": "APP", "pre": [ "MCN" ], "colours": [{ "hex": "#c42135" }]},
+        "CLT": { "callsign": "Charlotte Approach", "type": "APP", "pre": [ "CLT" ], "colours": [{ "hex": "#24824a" }]},
+        "AGS": { "callsign": "Augusta Approach", "type": "APP", "pre": [ "AGS" ], "colours": [{ "hex": "#772022" }]},
+        "AVL": { "callsign": "Asheville Approach", "type": "APP", "pre": [ "AVL" ], "colours": [{ "hex": "#00519c" }]},
+        "BHM": { "callsign": "Birmingham Approach", "type": "APP", "pre": [ "BHM" ], "colours": [{ "hex": "#c70f2e" }]},
+        "CHA": { "callsign": "Chattanooga Approach", "type": "APP", "pre": [ "CHA" ], "colours": [{ "hex": "#44026c" }]},
+        "GSO": { "callsign": "Greensboro Approach", "type": "APP", "pre": [ "GSO" ], "colours": [{ "hex": "#00713d" }]},
+        "GSP": { "callsign": "Greer Approach", "type": "APP", "pre": [ "GSP" ], "colours": [{ "hex": "#026340" }]},
+        "MGM": { "callsign": "Montgomery Approach", "type": "APP", "pre": [ "MGM" ], "colours": [{ "hex": "#808080" }]},
+        "TRI": { "callsign": "Tri City Approach", "type": "APP", "pre": [ "TRI" ], "colours": [{ "hex": "#01798c" }]},
+        "TYS": { "callsign": "Knoxville Approach", "type": "APP", "pre": [ "TYS" ], "colours": [{ "hex": "#f4d838" }]}
+    },
+    "extend": {
+        "maps": [
+            {
+                "suffix": ["APP", "DEP", "CTR", "TMU"],
+                "map": {
+                    "Area 1": "43",
+                    "Area 2": "32",
+                    "Area 3": "50",
+                    "Area 4": "20",
+                    "Area 5": "10",
+                    "Area 6": "03",
+                    "Area 7": "37",
+
+                    "A80": "A80",
+                    "AHN": "AHN",
+                    "CSG": "CSG",
+                    "MCN": "MCN",
+                    
+                    "AGS": "AGS",
+                    "AVL": "AVL",
+                    "BHM": "BHM",
+                    "CHA": "CHA",
+                    "CLT": "CLT",
+                    "GSO": "GSO",
+                    "GSP": "GSP",
+                    "MGM": "MGM",
+                    "TRI": "TRI",
+                    "TYS": "TYS"
+                }
+            }
+        ]
+    },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp" 
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure" 
+        }
+    }
+}
