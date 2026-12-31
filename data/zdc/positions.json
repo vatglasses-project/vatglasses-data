@@ -1,0 +1,77 @@
+{
+  "positions": {
+    "05": { "callsign": "Washington Center", "frequency": "133.550", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "09": { "callsign": "Washington Center", "frequency": "118.825", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "12": { "callsign": "Washington Center", "frequency": "126.875", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "17": { "callsign": "Washington Center", "frequency": "134.500", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "19": { "callsign": "Washington Center", "frequency": "125.450", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "20": { "callsign": "Washington Center", "frequency": "127.750", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "32": { "callsign": "Washington Center", "frequency": "133.725", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "36": { "callsign": "Washington Center", "frequency": "118.925", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "37": { "callsign": "Washington Center", "frequency": "133.025", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "51": { "callsign": "Washington Center", "frequency": "127.700", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "52": { "callsign": "Washington Center", "frequency": "133.575", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "54": { "callsign": "Washington Center", "frequency": "120.975", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "58": { "callsign": "Washington Center", "frequency": "121.025", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+    "59": { "callsign": "Washington Center", "frequency": "133.125", "pre": ["DC"], "type": "CTR", "colours": [{"hex": "#56de37"}] },
+
+    "ROA": { "callsign": "Roanoke Approach", "pre": ["ROA"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "RDU": { "callsign": "Raleigh Approach", "pre": ["RDU"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "ORF": { "callsign": "Norfolk Approach", "pre": ["ORF"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "NTU": { "callsign": "Oceana Approach", "pre": ["NTU"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "GSB": { "callsign": "Seymour Johnson Approach", "pre": ["GSB"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "ILM": { "callsign": "Wilmington Approach", "pre": ["ILM"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "FAY": { "callsign": "Fayetteville Approach", "pre": ["FAY"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "NCA": { "callsign": "Cherry Point Approach", "pre": ["NCA"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "NKT": { "callsign": "Cherry Point Approach", "pre": ["NKT"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "ACY": { "callsign": "Atlantic City Approach", "pre": ["ACY"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "DOV": { "callsign": "Dover Approach", "pre": ["DOV"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    
+    "PCT": { "callsign": "Potomac Approach", "pre": ["PCT"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "CHP": { "callsign": "Potomac Approach", "pre": ["BWI"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "JRV": { "callsign": "Potomac Approach", "pre": ["RIC"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "NHK": { "callsign": "Patuxent Approach", "pre": ["NHK"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "MTV": { "callsign": "Potomac Approach", "pre": ["DCA"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "SHD": { "callsign": "Potomac Approach", "pre": ["IAD"], "type": "APP", "colours": [{"hex": "#ffffff"}] }
+  },
+    "extend": {
+        "maps": [
+            {
+                "suffix": ["APP", "DEP", "CTR", "TMU"],
+                "map": {
+                  "PCT TRACON": ["CHP", "JRV", "MTV", "SHD"],
+                  "CHP Area": "CHP",
+                  "JRV Area": "JRV",
+                  "MTV Area": "MTV",
+                  "SHD Area": "SHD",
+                  "ORF TRACON": "ORF",
+                  "RDU TRACON": "RDU",
+                  "ROA TRACON": "ROA",
+                  "ACY TRACON": "ACY",
+                  "ILM TRACON": "ILM",
+                  "FAY TRACON": "FAY"
+                }
+            }
+        ]
+    },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
