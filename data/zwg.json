@@ -1800,7 +1800,7 @@
         },
         {
             "id": "Saskatoon",
-            "group": "TCA",
+            "group": "WPG",
             "owner": [
                 "XE",
                 "WK",
@@ -2064,7 +2064,7 @@
         },
         {
             "id": "Thunder Bay",
-            "group": "TCA",
+            "group": "WPG",
             "owner": [
                 "QT",
                 "SP",
@@ -4444,11 +4444,11 @@
           ]
       },
       "QT": {
-          "callsign": "Thunder Bay Terminal",
+          "callsign": "Winnipeg Centre",
           "frequency": "119.200",
           "type": "APP",
           "pre": [
-              "CYQT"
+              "WPG"
           ],
           "colours": [
               {
@@ -4522,11 +4522,11 @@
           ]
       },
       "XE": {
-          "callsign": "Saskatoon Terminal",
+          "callsign": "Winnipeg Centre",
           "frequency": "119.900",
           "type": "APP",
           "pre": [
-              "CYXE"
+              "WPG"
           ],
           "colours": [
               {
