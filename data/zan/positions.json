@@ -1,0 +1,45 @@
+{
+  "positions": {
+    "03": { "callsign": "Anchorage Center", "frequency": "133.300", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#00aeef"}] },
+    "04": { "callsign": "Anchorage Center", "frequency": "135.300", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#00aeef"}] },
+    "05": { "callsign": "Anchorage Center", "frequency": "125.700", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#39b54a"}] },
+    "06": { "callsign": "Anchorage Center", "frequency": "132.300", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#39b54a"}] },
+    "07": { "callsign": "Anchorage Center", "frequency": "119.500", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#39b54a"}] },
+    "08": { "callsign": "Anchorage Center", "frequency": "126.100", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#39b54a"}] },
+    "09": { "callsign": "Anchorage Center", "frequency": "124.800", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#00aeef"}] },
+    "10": { "callsign": "Anchorage Center", "frequency": "126.400", "pre": ["ZAN"], "type": "FSS", "colours": [{"hex": "#f7941d"}] },
+    "13": { "callsign": "Anchorage Center", "frequency": "125.200", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#00aeef"}] },
+    "14": { "callsign": "Anchorage Center", "frequency": "119.300", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#39b54a"}] },
+    "15": { "callsign": "Anchorage Center", "frequency": "120.900", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#00aeef"}] },
+    "16": { "callsign": "Anchorage Center", "frequency": "132.700", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#00aeef"}] },
+    "63": { "callsign": "Anchorage Center", "frequency": "125.950", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#ed1c24"}] },
+    "64": { "callsign": "Anchorage Center", "frequency": "134.400", "pre": ["ZAN"], "type": "FSS", "colours": [{"hex": "#ea0a8c"}] },
+    "68": { "callsign": "Anchorage Center", "frequency": "127.300", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#ed1c24"}] },
+    "69": { "callsign": "Anchorage Center", "frequency": "133.800", "pre": ["ANC"], "type": "CTR", "colours": [{"hex": "#ed1c24"}] },
+
+    "FAIE": { "callsign": "Fairbanks Approach", "frequency": "127.100", "pre": ["FAI"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "FAIW": { "callsign": "Fairbanks Approach", "frequency": "125.350", "pre": ["FAI"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "A11": { "callsign": "Anchorage Approach", "pre": ["ANC"], "type": "APP", "colours": [{"hex": "#ffffff"}] },
+    "ANCT": { "callsign": "Anchorage Tower", "pre": ["ANC"], "type": "TWR", "colours": [{"hex": "#ffffff"}] }
+  },
+  "callsigns": {
+    "DEL": {
+      "": "Clearance"
+    },
+    "RMP": {
+      "": "Ramp"
+    },
+    "GND": {
+      "": "Ground"
+    },
+    "TWR": {
+      "": "Tower"
+    },
+    "APP": {
+      "": "Approach"
+    },
+    "DEP": {
+      "": "Departure"
+    }
+  }
+}
