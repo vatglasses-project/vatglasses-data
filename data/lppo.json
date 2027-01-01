@@ -543,7 +543,7 @@
         {
             "id": "Lajes", 
             "group": "APP", 
-            "owner": ["LAA", "POC", "POR", "POR1"], 
+            "owner": ["LAA", "HRA", "PDA", "POC", "POR", "POR1"], 
             "sectors": [
                 {
                     "min": 7, 
