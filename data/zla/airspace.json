@@ -8192,7 +8192,7 @@
         "JCFP": {
             "id": "Palmdale",
             "group": "JCF",
-            "parent": "JCF",
+            "parent": "JCFA",
             "sectors": [
                 {
                     "min": 0,
