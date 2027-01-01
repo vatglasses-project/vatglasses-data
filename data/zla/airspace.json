@@ -3235,7 +3235,6 @@
         "27": {
             "id": "BFL H (27)",
             "group": "ZLA",
-            "parent": "38",
             "sectors": [
                 {
                     "min": 240,
@@ -4127,6 +4126,7 @@
         "38": {
             "id": "DAG H (38)",
             "group": "ZLA",
+            "parent": "27",
             "sectors": [
                 {
                     "min": 240,
