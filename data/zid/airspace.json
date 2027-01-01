@@ -2752,6 +2752,7 @@
         "KSXL": { "callsign": "Summersville", "coord": [38.231639, -80.870806] },
         "KSYM": { "callsign": "Morehead-Rowan County Clyde A Thomas Rgnl", "coord": [38.215, -83.587611] },
         "KTEL": { "callsign": "Perry County Muni", "coord": [38.018861, -86.692417], "pre": ["TEL"] },
+        "KTYQ": { "callsign": "Indianapolis Executive", "coord": [40.030667, -86.251444], "pre": ["TYQ"] },
         "KTZR": { "callsign": "Bolton", "coord": [39.901167, -83.136917], "pre": ["TZR"] },
         "KUMP": { "callsign": "Indianapolis Metropolitan", "coord": [39.935398, -86.045068], "pre": ["UMP"] },
         "KUNI": { "callsign": "Ohio University", "coord": [39.211893, -82.229255], "pre": ["ATO"] },

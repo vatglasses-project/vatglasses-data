@@ -1,6 +1,39 @@
 {
   "positions": {
-    
+    "16": { "callsign": "Los Angeles Center", "frequency": "124.625", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#00ff00" }] },
+    "25": { "callsign": "Los Angeles Center", "frequency": "126.525", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff0000" }] },
+    "26": { "callsign": "Los Angeles Center", "frequency": "135.300", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff0000" }] },
+    "27": { "callsign": "Los Angeles Center", "frequency": "128.375", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#f78102" }] },
+    "28": { "callsign": "Los Angeles Center", "frequency": "132.150", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff0000" }] },
+    "30": { "callsign": "Los Angeles Center", "frequency": "119.950", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "31": { "callsign": "Los Angeles Center", "frequency": "126.775", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ffff00" }] },
+    "34": { "callsign": "Los Angeles Center", "frequency": "132.625", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#00ff00" }] },
+    "35": { "callsign": "Los Angeles Center", "frequency": "128.075", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#0000ff" }] },
+    "37": { "callsign": "Los Angeles Center", "frequency": "133.550", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff00ff" }] },
+    "38": { "callsign": "Los Angeles Center", "frequency": "125.725", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#f78102" }] },
+    "39": { "callsign": "Los Angeles Center", "frequency": "133.200", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff00ff" }] },
+    "40": { "callsign": "Los Angeles Center", "frequency": "127.525", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff00ff" }] },
+    "53": { "callsign": "Los Angeles Center", "frequency": "118.025", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#0000ff" }] },
+    "54": { "callsign": "Los Angeles Center", "frequency": "135.250", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#00ff00" }] },
+    "60": { "callsign": "Los Angeles Center", "frequency": "134.475", "pre": ["LAX"], "type": "CTR", "colours": [{ "hex": "#ff00ff" }] },
+  
+    "BFL": { "callsign": "Bakersfield Approach", "pre": ["BFL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SCT": { "callsign": "SoCal Approach", "pre": ["SCT"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] },
+    "BUR": { "callsign": "SoCal Approach", "pre": ["BUR"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] },
+    "LAXA": { "callsign": "SoCal Approach", "pre": ["LAX"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] },
+    "ONT": { "callsign": "SoCal Approach", "pre": ["ONT"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] },
+    "RIV": { "callsign": "March Approach", "pre": ["RIV"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SNA": { "callsign": "SoCal Approach", "pre": ["SNA"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] },
+    "SAN": { "callsign": "SoCal Approach", "pre": ["SAN"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] },
+    "LAXD": { "callsign": "SoCal Departure", "pre": ["LAX"], "type": "DEP", "colours": [{ "hex": "#03f2ff" }] },
+    "NTD": { "callsign": "Point Mugu Approach", "pre": ["NTD"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "SBA": { "callsign": "Santa Barbara Approach", "pre": ["SBA"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "NYL": { "callsign": "Yuma Approach", "pre": ["NYL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "L30": { "callsign": "Las Vegas Approach", "pre": ["L30"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+
+    "JCF": { "callsign": "Joshua Approach", "pre": ["JCF"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "LSV": { "callsign": "Nellis Approach", "pre": ["LSV"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] }
+  
   },
   "callsigns": {
     "DEL": {
