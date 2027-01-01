@@ -109,6 +109,9 @@
         "DEL": {
             "": "Clearance"
         },
+		"RMP": {
+			"": "Ramp"
+		},
         "GND": {
             "": "Ground"
         },
