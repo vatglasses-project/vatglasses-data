@@ -60,7 +60,6 @@
         "P1N":{"callsign":"Philadelphia Approach",                         "pre": ["PHL"], "type": "APP", "colours": [{"hex":"#0e8d51"}] },
         "P1E":{"callsign":"Philadelphia Departure",                        "pre": ["PHL"], "type": "DEP", "colours": [{"hex":"#0e8d51"}] },
 
-        
         "N1LC":{"callsign":"New York Departure",    "frequency":"120.400", "pre": ["NY"], "type": "DEP", "colours": [{"hex":"#4180C7"}] },
         "N1VC":{"callsign":"New York Approach",     "frequency":"120.800", "pre": ["NY"], "type": "APP", "colours": [{"hex":"#0e498b"}] },
         "N2JC":{"callsign":"New York Departure",    "frequency":"135.900", "pre": ["NY"], "type": "DEP", "colours": [{"hex":"#AFAFAF"}] },
@@ -82,10 +81,37 @@
         "N5E":{"callsign":"New York Approach",       "pre": ["NY"], "type": "DEP", "colours": [{"hex":"#36A720"}] }
         
     },
+    "extend": {
+        "maps": [
+            {
+                "suffix": ["APP"],
+                "map": {
+                    "EWR": "N4PC",
+                    "LGA": "N1VC",
+                    "JFK": "N2KC",
+                    "CSK": "N5H",
+                    "SWF": "N5H",
+                    "LIB": "N5E"
+                }
+            },
+            {
+                "suffix": ["DEP"],
+                "map": {
+                    "EWR": "N4NC",
+                    "LGA": "N1LC",
+                    "JFK": "N2JC",
+                    "LIB": "N5E"
+                }
+            }
+        ]
+    },
     "callsigns": {
         "DEL": {
             "": "Clearance"
         },
+		"RMP": {
+			"": "Ramp"
+		},
         "GND": {
             "": "Ground"
         },

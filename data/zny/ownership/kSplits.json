@@ -63,14 +63,14 @@
 
         "P1N": [ "P1N", "P1E", "26", "34", "56" ],
 
-        "N1L": [ "N1L", "N1LC", "N1V", "N1VC", "N2JC", "N4NC", "N2KC", "N4PC", "56" ],
-        "N1Y": [ "N1V", "N1VC", "N2KC", "N4PC", "N1L", "N1LC", "N2JC", "N4NC", "56" ],
-        "N1V": [ "N1V", "N1VC", "N2KC", "N4PC", "56" ],
-        "N2J": [ "N2J", "N2JC", "N2K", "N2KC", "N1LC", "N4NC", "N1VC", "N4PC", "56" ],
-        "N2K": [ "N2K", "N2KC", "N1VC", "N4PC", "56" ],
-        "N3H": [ "N3H", "N2K", "N2KC", "N1VC", "N4PC", "56" ],
-        "N4N": [ "N4N", "N4NC", "N4P", "N4PC", "N1LC", "N2JC", "N1VC", "N2KC", "56" ],
-        "N4P": [ "N4P", "N4PC", "N1VC", "N2KC", "56" ],
+        "N1L": [ "N1L", "N1LC", "N1V", "N1VC", "56" ],
+        "N1Y": [ "N1V", "N1VC", "N1L", "N1LC", "56" ],
+        "N1V": [ "N1V", "N1VC", "56" ],
+        "N2J": [ "N2J", "N2JC", "N2K", "N2KC", "56" ],
+        "N2K": [ "N2K", "N2KC", "56" ],
+        "N3H": [ "N3H", "N2K", "N2KC", "56" ],
+        "N4N": [ "N4N", "N4NC", "N4P", "N4PC", "56" ],
+        "N4P": [ "N4P", "N4PC", "56" ],
         "N5H": [ "N5H", "N5W", "N5E", "56" ],
         "N5W": [ "N5E", "N5W", "56" ]
     },
