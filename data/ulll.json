@@ -922,6 +922,7 @@
             "id": "Vologda 2",
             "group": "LL",
             "owner": [
+                "W2",
                 "W",
                 "WK",
                 "PC",
@@ -1120,6 +1121,7 @@
             "id": "Vologda 1",
             "group": "LL",
             "owner": [
+                "W1",
                 "W",
                 "WK",
                 "PC",
@@ -7965,6 +7967,8 @@
         "S": {"callsign": "Peterburg Control", "frequency": "133.300", "type": "CTR", "pre": ["ULLL"], "colours": [{"hex": "#cd8c00"}]},
         "WK": {"callsign": "Peterburg Control", "frequency": "131.300", "type": "CTR", "pre": ["ULLL"], "colours": [{"hex": "#4f8c00"}]},
         "W": {"callsign": "Peterburg Control", "frequency": "132.900", "type": "CTR", "pre": ["ULLL"], "colours": [{"hex": "#f78c00"}]},
+        "W1": {"callsign": "Peterburg Control", "frequency": "132.900", "type": "CTR", "pre": ["ULLL"], "colours": [{"hex": "#f78c00"}]},
+        "W2": {"callsign": "Peterburg Control", "frequency": "131.300", "type": "CTR", "pre": ["ULLL"], "colours": [{"hex": "#c38c00"}]},
         "MKT": {"callsign": "Talovka", "frequency": "121.200", "type": "TWR", "pre": ["ULMK"], "colours": [{"hex": "#005500"}]},
         "MK": {"callsign": "Murmask Radar", "frequency": "120.700", "type": "APP", "pre": ["ULMM"], "colours": [{"hex": "#00000d"}]},
         "MT": {"callsign": "Murmansk Tower", "frequency": "120.300", "type": "TWR", "pre": ["ULMM"], "colours": [{"hex": "#000500"}]},
