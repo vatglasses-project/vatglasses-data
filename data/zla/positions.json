@@ -29,7 +29,7 @@
     "NTD": { "callsign": "Point Mugu Approach", "pre": ["NTD"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
     "SBA": { "callsign": "Santa Barbara Approach", "pre": ["SBA"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
     "NYL": { "callsign": "Yuma Approach", "pre": ["NYL"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
-    "L30": { "callsign": "Las Vegas Approach", "pre": ["L30"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
+    "L30": { "callsign": "Las Vegas Approach", "pre": ["LAS"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
 
     "JCF": { "callsign": "Joshua Approach", "pre": ["JCF"], "type": "APP", "colours": [{ "hex": "#ffffff" }] },
     "LSV": { "callsign": "Nellis Approach", "pre": ["LSV"], "type": "APP", "colours": [{ "hex": "#03f2ff" }] }
